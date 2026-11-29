@@ -1,62 +1,70 @@
 {
-    "script_text": "Gemini, something you've chased for months finally moves \u2014 and it starts with one simple conversation. Early week, Mercury, your ruler, sits in Sagittarius in your 7th House, sextile Venus in Libra in your 5th House, so texts flirt back and a date turns serious. But Sun square Mars in Virgo sparks money and home friction Monday, worst Tuesday. Wednesday, Mercury enters Capricorn, your 8th House, and trines Mars, so contracts, salary, and shared cash move. Thursday, Jupiter in Leo trines your Sun from your 3rd House, expanding partnership news; Friday's Venus square Mercury means clarify, don't ghost; weekend turns warm, committed. Wednesday is your power day because Mercury, your air-sign ruler, enters your 8th House and trines Mars. Friday is your trap day because Venus in your 5th squares Mercury. Ask one clear, direct question before signing anything this week. Follow for daily cosmic updates.",
+    "script_text": "Gemini, this week your words can either seal a deal or start a war. Monday and Tuesday bring Mercury in Sagittarius in your 7th House trine Jupiter in Leo in your 3rd, making negotiations and romantic conversations lucky. But Tuesday night Mercury opposes Uranus in your 1st House, so expect a sudden text or partner surprise\u2014don\u2019t fire back. Midweek, Venus slips into Sagittarius and your 7th House, softening love and attracting allies. Thursday through Sunday, the Sun in Sagittarius trines Saturn in Aries in your 11th House, stabilizing friendships and long-term goals. Mars in Capricorn in your 8th House sextiles Venus in 6th, boosting work bonuses and shared money. Wednesday is your power day because Venus enters your 7th House. Tuesday is your worst day because Mercury opposes Uranus. Use your Air-element adaptability, Gemini, and ask clarifying question before agreeing. Follow for daily updates.",
     "captions_structure": [
         {
             "text": "GEMINI ALERT",
             "type": "header"
         },
         {
-            "text": "Gemini, something you've chased for months finally moves \u2014 and it starts with one simple conversation.",
+            "text": "Gemini, this week your words can either seal a deal or start a war.",
             "type": "normal"
         },
         {
-            "text": "Mercury, your ruler, sits in Sagittarius in your 7th House, sextile Venus in Libra in your 5th House.",
+            "text": "Mercury in Sagittarius trines Jupiter in Leo\u2014negotiations and romance get lucky.",
             "type": "normal"
         },
         {
-            "text": "But Sun square Mars in Virgo sparks money and home friction Monday, worst Tuesday.",
+            "text": "Tuesday night Mercury opposes Uranus: expect a sudden text or partner surprise.",
             "type": "normal"
         },
         {
-            "text": "Wednesday, Mercury enters Capricorn, your 8th House, and trines Mars.",
+            "text": "Midweek Venus enters your 7th House, softening love and attracting allies.",
             "type": "normal"
         },
         {
-            "text": "Thursday, Jupiter trines your Sun. Friday: Venus square Mercury \u2014 clarify, don't ghost.",
+            "text": "The Sun trines Saturn in your 11th House\u2014friendships and goals stabilize.",
             "type": "normal"
         },
         {
-            "text": "Ask one clear question before signing anything. Follow for daily cosmic updates.",
+            "text": "Mars in Capricorn sextiles Venus in your 6th: work bonuses and shared money rise.",
+            "type": "normal"
+        },
+        {
+            "text": "Wednesday is your power day. Tuesday is your worst day.",
+            "type": "normal"
+        },
+        {
+            "text": "Follow for daily updates.",
             "type": "normal"
         }
     ],
     "lucky_numbers": [
         "7",
-        "19",
-        "42"
+        "11",
+        "21"
     ],
-    "lucky_color": "Sky Blue",
-    "monthly_vibe": "Bold Commitments",
-    "title": "The Stars Are Warning Gemini...",
-    "youtube_title": "Mercury Just Flipped Gemini's Money House #shorts",
-    "youtube_description": "Mercury, your ruling planet, leaves your 7th House and lands in your 8th this week \u2014 and that shift rewires both love and money. Jupiter's trine to your Sun on Thursday could bring a partnership announcement you never expected. Comment your sign for your personal update.",
+    "lucky_color": "Emerald Green",
+    "monthly_vibe": "Fast & Fated",
+    "title": "Gemini Weekly Horoscope November 29, 2026",
+    "youtube_title": "Gemini: A Sudden Text Changes Everything #shorts",
+    "youtube_description": "Gemini, Mercury opposes Uranus this week\u2014one conversation could flip your plans. Venus then enters your 7th House while the Sun trines Saturn, revealing who is truly on your side. Comment your sign to lock in your luck.",
     "youtube_tags": [
-        "gemini horoscope",
-        "gemini weekly",
-        "weekly horoscope",
         "astrology",
         "horoscope",
-        "mercury transit",
+        "gemini",
+        "gemini horoscope",
+        "weekly astrology",
+        "mercury opposite uranus",
+        "venus in sagittarius",
         "gemini love",
         "gemini career",
-        "venus in libra",
-        "jupiter trine sun",
-        "zodiac signs",
-        "cosmic guidance"
+        "cosmic energy",
+        "planetary transits",
+        "gemini 2026"
     ],
     "type": "weekly",
     "target": "Gemini",
-    "date": "Nov 23 - Nov 29",
+    "date": "Nov 29 - Dec 05",
     "images": [
         "assets/zodiac_signs/Gemini.jpg"
     ],

@@ -1,42 +1,54 @@
 {
-  "script_text": "Stop, Cancer\u2014your ruler the Moon is exposing a truth you\u2019ve been avoiding. Your ruling planet, the Moon, glides through Taurus in your 11th House, forming a sextile to your natal Cancer Sun, making friendships and future plans feel surprisingly clear. Meanwhile, Jupiter in Leo in your 2nd House of money trines Saturn in Aries in your 10th House of career, rewarding patience with tangible recognition. As a water sign, your instincts read undercurrents others miss. In love, don\u2019t hide behind old moods; a sincere message can reopen a door, and taken Cancer should watch for jealousy dressed as concern. At work, follow the numbers, not the noise\u2014an invoice, bonus, or overdue payment moves forward, and a colleague\u2019s idea can become your income stream. Avoid emotional spending and signing without reading twice. The blessing is a quiet ally who sees your potential. Follow for tomorrow\u2019s reading.",
+  "script_text": "Stop, Cancer\u2014your ruling Moon is forcing a money decision you can\u2019t ignore. As a Water sign, you feel every current, and the Sun in Sagittarius squares Saturn in Aries, locking your 6th House of work against your 10th House of career. Your Moon in Leo in the 2nd House trines that Sun, creating a literal money pipeline through disciplined effort. In love, Venus in Sagittarius in your 6th House brings romance through service; single Cancers attract someone met at work or the gym, while attached Cancers must avoid nitpicking. Career-wise, Saturn in the 10th demands proof\u2014submit the portfolio, not the excuse, and watch a delayed payment clear before the weekend closes. Avoid impulsive contracts, yet accept the unexpected bonus hidden in your 2nd House\u2014Uranus in Gemini in your 12th House says rest is strategy, not laziness. Follow for tomorrow\u2019s reading.",
   "captions_structure": [
     {
-      "text": "CANCER",
+      "text": "CANCER ALERT",
       "type": "header"
     },
     {
-      "text": "Stop, Cancer\u2014your ruler the Moon is exposing a truth you\u2019ve been avoiding.",
+      "text": "Stop, Cancer\u2014your ruling Moon is forcing a money decision you can\u2019t ignore.",
+      "type": "normal"
+    },
+    {
+      "text": "Sun in Sagittarius squares Saturn in Aries: 6th House work vs 10th House career.",
+      "type": "normal"
+    },
+    {
+      "text": "Venus in your 6th House brings romance through service.",
+      "type": "normal"
+    },
+    {
+      "text": "Follow for tomorrow\u2019s reading.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
-    "2",
     "7",
-    "11"
+    "11",
+    "21"
   ],
-  "lucky_color": "Moonstone Silver",
-  "monthly_vibe": "Emotional Clarity",
-  "title": "Cancer Daily Horoscope November 23, 2026",
-  "youtube_title": "Cancer, The Moon Is Forcing This Truth #shorts",
-  "youtube_description": "Cancer, your ruling Moon in Taurus is waking up your 11th House, while Jupiter and Saturn turn patience into visible career rewards. This reading reveals where love reopens and money finally moves. Comment your sign for a personal check-in.",
+  "lucky_color": "Deep Aqua",
+  "monthly_vibe": "Disciplined Flow",
+  "title": "Cancer Daily Horoscope November 29, 2026",
+  "youtube_title": "Cancer: Moon Forces a Money Choice #shorts",
+  "youtube_description": "Cancer, the Sun square Saturn in Aries is testing your 6th and 10th Houses on November 29. Your Moon in the 2nd House trines the Sun, revealing where disciplined effort turns into cash\u2014and one unexpected bonus to accept. Comment your sign if this landed.",
   "youtube_tags": [
+    "astrology",
+    "horoscope",
+    "cancer",
     "cancer horoscope",
     "daily horoscope",
-    "astrology",
-    "moon in taurus",
-    "jupiter transit",
-    "cancer love",
-    "cancer career",
-    "water sign energy",
-    "zodiac predictions",
-    "cosmic guidance",
-    "november horoscope",
-    "astrology today"
+    "moon transit",
+    "saturn square sun",
+    "zodiac",
+    "cosmic energy",
+    "water sign",
+    "november 2026",
+    "astrology reading"
   ],
   "type": "daily",
   "target": "Cancer",
-  "date": "November 23, 2026",
+  "date": "November 29, 2026",
   "images": [
     "assets/zodiac_signs/Cancer.jpg"
   ],
