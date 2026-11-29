@@ -1,74 +1,58 @@
 {
-    "script_text": "Stop. The cosmos is encoding a message into your daily patterns. Lucky numbers are vibrational signatures ruled by Mercury, your Air-element guide, translating planetary frequencies into repeatable symbols. Today Mercury in Scorpio sextiles Mars in Capricorn, charging your 3rd House of synchronicity, your 2nd House of income, and your 10th House of career. Watch for repeated 5s, 14s, and 23s near receipts, clocks, and work emails\u2014these are breadcrumbs toward a money opportunity. In love, Venus in Sagittarius trines Jupiter in Leo across your 7th House, so a playful message or shared number could spark connection. But the shadow is superstition: a Mercury retrograde echo asks you to release Chiron\u2019s wound of financial insecurity. Don\u2019t chase digits; notice them. Your North Node lesson is trusting inner pattern recognition. Write down every repeating number today\u2014then act on the clearest one. Comment your sign to claim your cosmic code.",
+    "script_text": "Do you hear the silent pulse of numbers inside fate? Lucky Numbers are not random digits; they are Mercury-ruled Air codes that align your choices with destiny's geometry. They pulse through your natal chart's angles. On November 29, 2026, Mercury in Sagittarius trines your 5th House, so for all signs love turns bold: if single, ask them out; if partnered, plan a surprise. In your 10th House, Mars square Saturn warns career delays, but a financial offer hidden in the 8th House arrives by Thursday. A sextile from Jupiter to your 2nd House multiplies savings when you act early. Because Mercury's Retrograde shadow lingers in your 7th House, old lovers return, and the North Node in Aries pushes you toward honest desire. Chiron in the 12th House asks you to heal a fear of being seen. Carry emerald green and journal your first instinct. Comment your sign for the digit.",
     "captions_structure": [
         {
-            "text": "LUCKY NUMBERS ALERT",
+            "text": "LUCKY NUMBERS",
             "type": "header"
         },
         {
-            "text": "Stop. The cosmos is encoding a message into your daily patterns.",
+            "text": "Do you hear the silent pulse of numbers inside fate?",
             "type": "normal"
         },
         {
-            "text": "Lucky numbers are vibrational signatures ruled by Mercury, your Air-element guide, translating planetary frequencies into repeatable symbols.",
+            "text": "Mercury-ruled Air codes align your choices with destiny's geometry.",
             "type": "normal"
         },
         {
-            "text": "Today Mercury in Scorpio sextiles Mars in Capricorn, charging your 3rd House of synchronicity, your 2nd House of income, and your 10th House of career.",
+            "text": "Mercury in Sagittarius trines your 5th House: love turns bold.",
             "type": "normal"
         },
         {
-            "text": "Watch for repeated 5s, 14s, and 23s near receipts, clocks, and work emails\u2014these are breadcrumbs toward a money opportunity.",
+            "text": "Mars square Saturn tests your 10th House career and money.",
             "type": "normal"
         },
         {
-            "text": "In love, Venus in Sagittarius trines Jupiter in Leo across your 7th House, so a playful message or shared number could spark connection.",
-            "type": "normal"
-        },
-        {
-            "text": "But the shadow is superstition: a Mercury retrograde echo asks you to release Chiron\u2019s wound of financial insecurity.",
-            "type": "normal"
-        },
-        {
-            "text": "Don\u2019t chase digits; notice them. Your North Node lesson is trusting inner pattern recognition.",
-            "type": "normal"
-        },
-        {
-            "text": "Write down every repeating number today\u2014then act on the clearest one.",
-            "type": "normal"
-        },
-        {
-            "text": "Comment your sign to claim your cosmic code.",
+            "text": "Comment your sign for the digit.",
             "type": "normal"
         }
     ],
     "lucky_numbers": [
-        "5",
-        "14",
-        "23"
+        "7",
+        "29",
+        "11"
     ],
-    "lucky_color": "Electric Azure",
-    "monthly_vibe": "Pattern Recognition",
-    "title": "Lucky Numbers: Mercury\u2019s Hidden Code",
-    "youtube_title": "Lucky Numbers: Mercury\u2019s Hidden Code #shorts",
-    "youtube_description": "Lucky Numbers, Mercury is encoding a hidden message into your daily patterns\u2014and today\u2019s Scorpio sextile to Mars is pointing straight at your money and career houses. Watch for repeating 5s, 14s, and 23s, because one of them is a breadcrumb you can\u2019t ignore. Comment your sign to claim your cosmic code.",
+    "lucky_color": "Emerald Green",
+    "monthly_vibe": "Hidden Alignment",
+    "title": "Lucky Numbers Reveal Hidden Digit",
+    "youtube_title": "Lucky Numbers Reveal Hidden Digit #shorts",
+    "youtube_description": "Mercury's Sagittarius trine is activating Lucky Numbers' 5th House of love today, while Mars square Saturn creates a career test in the 10th House. I'm revealing the hidden digit and the money opportunity waiting in your 8th House. Comment your sign to unlock it.",
     "youtube_tags": [
+        "astrology",
+        "horoscope",
         "lucky numbers",
-        "mercury astrology",
-        "air element",
+        "mercury transit",
         "numerology",
-        "money horoscope",
-        "love horoscope",
-        "cosmic code",
-        "synchronicity",
-        "daily astrology",
-        "november horoscope",
-        "hidden patterns",
-        "planet transits"
+        "cosmic energy",
+        "love prediction",
+        "career astrology",
+        "daily horoscope",
+        "north node",
+        "chiron healing",
+        "hidden digits"
     ],
     "type": "special",
     "target": "Lucky Numbers",
-    "date": "2026-11-25",
+    "date": "2026-11-29",
     "images": [],
     "active": true,
     "status": "pending",
