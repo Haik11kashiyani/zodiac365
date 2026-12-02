@@ -1,44 +1,48 @@
 {
-    "script_text": "Stop scrolling, Gemini, because this week flips your 7th House spotlight. Early week, Mercury in your 7th House trines Saturn in your 11th, making Monday's career talks solid. Tuesday's Moon in your 4th House squares Uranus in your 1st; keep home emotions private. Mid-week, Venus enters your 7th House and trines Pluto in your 9th, turning a private attraction into an honest conversation about the future. Late week, your Air element sharpens as the Sun in your 7th House opposes Uranus in your 1st, making Thursday perfect to pitch or request a raise through your 2nd House Jupiter. Friday's Moon in your 7th House asks balance; weekend quiet regrouping. Best day is Wednesday, because Venus activates your 7th House and warms love. Worst day is Tuesday, because the Moon squares Uranus at home. Advice: Send the important message after two p.m. Follow for daily updates.",
+    "script_text": "Gemini, this isn't a breakdown \u2014 Uranus is rebooting you. Through Wednesday, Uranus retrograde in your 1st House trines Pluto in your 9th, so expect sudden insight. Venus in your 6th House squares Pluto: Monday, a coworker pushes your buttons. Mercury, your ruler, in your 8th House trines Saturn and Neptune in your 11th: Thursday, negotiate that raise. Mid-week, the Sun in your 7th House shines on one relationship. From Saturday, Neptune stations direct in your 11th, clearing career fog. Sunday, Mercury enters your 9th House and your airy mind finally exhales. Wednesday is your power day because Uranus in your 1st House trines Pluto in your 9th. Tuesday is your worst day because Venus in your 6th House squares Pluto. Wear Electric Violet to channel Uranus. Follow for daily updates.",
     "captions_structure": [
         {
-            "text": "GEMINI",
+            "text": "GEMINI ALERT",
             "type": "header"
         },
         {
-            "text": "Stop scrolling, Gemini, because this week flips your 7th House spotlight.",
+            "text": "Gemini, this isn't a breakdown \u2014 Uranus is rebooting you.",
             "type": "normal"
         },
         {
-            "text": "Early week, Mercury in your 7th House trines Saturn in your 11th, making Monday's career talks solid.",
+            "text": "Through Wednesday, Uranus retrograde in your 1st House trines Pluto in your 9th, so expect sudden insight.",
             "type": "normal"
         },
         {
-            "text": "Tuesday's Moon in your 4th House squares Uranus in your 1st; keep home emotions private.",
+            "text": "Venus in your 6th House squares Pluto: Monday, a coworker pushes your buttons.",
             "type": "normal"
         },
         {
-            "text": "Mid-week, Venus enters your 7th House and trines Pluto in your 9th, turning a private attraction into an honest conversation about the future.",
+            "text": "Mercury, your ruler, in your 8th House trines Saturn and Neptune in your 11th: Thursday, negotiate that raise.",
             "type": "normal"
         },
         {
-            "text": "Late week, your Air element sharpens as the Sun in your 7th House opposes Uranus in your 1st, making Thursday perfect to pitch or request a raise through your 2nd House Jupiter.",
+            "text": "Mid-week, the Sun in your 7th House shines on one relationship.",
             "type": "normal"
         },
         {
-            "text": "Friday's Moon in your 7th House asks balance; weekend quiet regrouping.",
+            "text": "From Saturday, Neptune stations direct in your 11th, clearing career fog.",
             "type": "normal"
         },
         {
-            "text": "Best day is Wednesday, because Venus activates your 7th House and warms love.",
+            "text": "Sunday, Mercury enters your 9th House and your airy mind finally exhales.",
             "type": "normal"
         },
         {
-            "text": "Worst day is Tuesday, because the Moon squares Uranus at home.",
+            "text": "Wednesday is your power day because Uranus in your 1st House trines Pluto in your 9th.",
             "type": "normal"
         },
         {
-            "text": "Advice: Send the important message after two p.m.",
+            "text": "Tuesday is your worst day because Venus in your 6th House squares Pluto.",
+            "type": "normal"
+        },
+        {
+            "text": "Wear Electric Violet to channel Uranus.",
             "type": "normal"
         },
         {
@@ -47,32 +51,31 @@
         }
     ],
     "lucky_numbers": [
-        "7",
-        "11",
-        "21"
+        "4",
+        "10",
+        "22"
     ],
-    "lucky_color": "Emerald Green",
-    "monthly_vibe": "Electric Reflection",
-    "title": "Gemini Weekly Horoscope November 30, 2026",
-    "youtube_title": "Gemini: Your 7th House Ignites #shorts",
-    "youtube_description": "Gemini, Venus is lighting your 7th House while the Sun opposes Uranus in your 1st, so love and career demand a bold choice. This forecast reveals your power day and the one money conversation to handle carefully. Comment your sign if this message landed.",
+    "lucky_color": "Electric Violet",
+    "monthly_vibe": "Sudden Reinvention",
+    "title": "Gemini Weekly Horoscope December 02, 2026",
+    "youtube_title": "Gemini: Something In You Is Breaking Open #shorts",
+    "youtube_description": "Gemini, Uranus in your 1st House is trining Pluto in your 9th, and it's rewriting how you see yourself. Watch what happens when Mercury hits your 8th House this Thursday. Comment your sign so I know who's here!",
     "youtube_tags": [
-        "astrology",
-        "horoscope",
-        "gemini",
         "gemini horoscope",
+        "gemini weekly",
+        "uranus in gemini",
+        "astrology this week",
+        "horoscope december",
+        "western astrology",
         "weekly horoscope",
-        "love horoscope",
-        "career astrology",
-        "venus transit",
-        "uranus transit",
+        "gemini love",
+        "gemini career",
         "cosmic energy",
-        "astrology today",
         "zodiac forecast"
     ],
     "type": "weekly",
     "target": "Gemini",
-    "date": "Nov 30 - Dec 06",
+    "date": "Dec 02 - Dec 08",
     "images": [
         "assets/zodiac_signs/Gemini.jpg"
     ],

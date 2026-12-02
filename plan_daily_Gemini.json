@@ -1,82 +1,50 @@
 {
-  "script_text": "Stop scrolling, Gemini \u2014 Mercury is rewriting your love story tonight. Mercury, your ruling planet, is sweeping through Sagittarius, your 7th House of Partnership, forming a tight trine to Jupiter in Leo, your 3rd House of communication. Meanwhile, Uranus in your 1st House makes you magnetic and unpredictable. As an Air sign, you're electric. Single? Expect a bold, well-traveled stranger to slide into your DMs within seventy-two hours. Taken? Your partner finally speaks what they've swallowed since November's Full Moon in Gemini. In your 10th House of career, Saturn meets Neptune in Aries, demanding you attach a real number to your ambition: send that pitch, name your fee, ask for the raise. Avoid signing contracts before Mercury leaves Sagittarius; your blessing is an unexpected message reopening a door you'd closed. Follow for tomorrow's reading, Gemini \u2014 Mercury doesn't wait.",
+  "script_text": "Stop! Gemini, Mercury is firing a warning across your 10th House right now. Your ruling planet Mercury squares Saturn in Pisces, hitting your 10th House of career and your 1st House of self through your Air element\u2019s need for clarity. Saturn demands structure while Mercury scatters focus into your 6th House of daily work; expect a power struggle with a boss or client, but the pressure sharpens your words. In love, Venus trine Uranus in your 11th House brings sudden chemistry through friends or groups; single Gemini, accept the unexpected invite. Taken, avoid testing your partner\u2014Mercury\u2019s square makes honesty the only safe move. For career and money, Jupiter in your 2nd House sextiles Mercury, opening a bonus, raise, or salary talk; don\u2019t sign until the energy clarifies. Avoid an impulsive text at 3 p.m.; an unexpected gift arrives through a colleague in your 6th House. Follow for tomorrow\u2019s reading.",
   "captions_structure": [
     {
       "text": "GEMINI",
       "type": "header"
     },
     {
-      "text": "Stop scrolling, Gemini \u2014 Mercury is rewriting your love story tonight.",
+      "text": "Mercury squares Saturn in your 10th House.",
       "type": "normal"
     },
     {
-      "text": "Mercury, your ruling planet, is sweeping through Sagittarius, your 7th House of Partnership,",
+      "text": "Venus trine Uranus in your 11th House brings sudden chemistry.",
       "type": "normal"
     },
     {
-      "text": "forming a tight trine to Jupiter in Leo, your 3rd House of communication.",
-      "type": "normal"
-    },
-    {
-      "text": "Meanwhile, Uranus in your 1st House makes you magnetic and unpredictable. As an Air sign, you're electric.",
-      "type": "normal"
-    },
-    {
-      "text": "Single? Expect a bold, well-traveled stranger to slide into your DMs within seventy-two hours.",
-      "type": "normal"
-    },
-    {
-      "text": "Taken? Your partner finally speaks what they've swallowed since November's Full Moon in Gemini.",
-      "type": "normal"
-    },
-    {
-      "text": "In your 10th House of career, Saturn meets Neptune in Aries,",
-      "type": "normal"
-    },
-    {
-      "text": "demanding you attach a real number to your ambition: send that pitch, name your fee, ask for the raise.",
-      "type": "normal"
-    },
-    {
-      "text": "Avoid signing contracts before Mercury leaves Sagittarius;",
-      "type": "normal"
-    },
-    {
-      "text": "your blessing is an unexpected message reopening a door you'd closed.",
-      "type": "normal"
-    },
-    {
-      "text": "Follow for tomorrow's reading, Gemini \u2014 Mercury doesn't wait.",
+      "text": "Follow for tomorrow\u2019s reading.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
-    "3",
     "7",
+    "11",
     "21"
   ],
-  "lucky_color": "Electric Citrine",
-  "monthly_vibe": "Bold Revelation",
-  "title": "Gemini \u2014 Mercury Just Rewrote Your Love Life",
-  "youtube_title": "Gemini: A Stranger Is Coming in 72 Hours #shorts",
-  "youtube_description": "Gemini, your ruling planet Mercury is trining Jupiter in your 7th House right now, and it's cracking your love life wide open. This reading reveals who's sliding into your orbit within seventy-two hours, the real number to attach to your 10th House ambition, and the one contract you must not sign. Comment your sign so I know who's watching.",
+  "lucky_color": "Emerald Green",
+  "monthly_vibe": "Sharp Reflection",
+  "title": "Gemini Daily Horoscope December 02, 2026",
+  "youtube_title": "Gemini: Mercury Warns Your Career #shorts",
+  "youtube_description": "Gemini, Mercury squares Saturn in your 10th House today, and your Air-element mind is being tested by authority. This reading reveals where a sudden 11th-House connection could change your love life and what career money move to delay. Comment your sign for a personal note.",
   "youtube_tags": [
+    "astrology",
+    "horoscope",
     "gemini horoscope",
-    "gemini daily horoscope",
-    "gemini love horoscope",
-    "gemini career horoscope",
-    "gemini",
-    "mercury transit",
-    "daily astrology",
-    "zodiac signs",
-    "air signs",
-    "planetary transits",
-    "7th house astrology",
-    "cosmic energy"
+    "mercury square saturn",
+    "air sign energy",
+    "career astrology",
+    "love horoscope",
+    "daily horoscope",
+    "zodiac prediction",
+    "cosmic energy",
+    "december horoscope",
+    "gemini today"
   ],
   "type": "daily",
   "target": "Gemini",
-  "date": "November 30, 2026",
+  "date": "December 02, 2026",
   "images": [
     "assets/zodiac_signs/Gemini.jpg"
   ],

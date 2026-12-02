@@ -1,66 +1,74 @@
 {
-    "script_text": "Cancer, this week your Water-sign, Moon-ruled heart gets a cosmic check, stop waiting for permission. Monday's Moon in your 1st House trines Saturn retrograde in your 9th, so long-term plans quietly align; but Mercury in your 6th House squares Saturn, making paperwork heavy. Wednesday is strongest because Venus in Sagittarius, your 6th House, sextiles Pluto in Aquarius, your 8th, turning a work connection intimate. Thursday's turning point is Mars in Cancer trining Saturn retrograde in Pisces, your 9th, so bold action finally gets institutional backing. By Friday, Mercury clears the square, and the weekend Moon in Scorpio lights your 5th House, so romance gets a second wind and a real conversation. Monday is toughest because Mercury squares Saturn across your 6th and 9th, muddying career and money details. Write down one boundary with a boss or partner before Thursday's Mars-Saturn trine. Follow for daily updates.",
+    "script_text": "Stop scrolling, Cancer, this week your Moon-ruled waters force a choice between comfort and real intimacy. Early week, the Sun in Sagittarius trines Saturn in Aries, so your 6th House effort gets noticed by 10th House authority, while Venus in Scorpio sextiles Mars in Virgo, lighting your 5th House with bold flirtation. Wednesday is your power day because that Venus-Mars sextile peaks, making messages magnetic. Thursday is your hardest day because Venus squares Jupiter retrograde in your 2nd House, warning against buying love or overspending. Midweek, Venus slips into Sagittarius, moving affection from secrecy into honest conversation. Friday's Sun sextile Pluto in Aquarius strengthens 8th House negotiations. Saturday's Moon in Scorpio deepens your 5th House, perfect for private romance. Sunday's Moon in Sagittarius opens your 6th House to practical routines. Choose one task. Breathe. Let clarity settle, Cancer; trust your timing. Follow for daily updates.",
     "captions_structure": [
         {
             "text": "CANCER",
             "type": "header"
         },
         {
-            "text": "Cancer, this week your Water-sign, Moon-ruled heart gets a cosmic check, stop waiting for permission.",
+            "text": "Stop scrolling, Cancer, this week your Moon-ruled waters force a choice between comfort and real intimacy.",
             "type": "normal"
         },
         {
-            "text": "Monday's Moon in your 1st House trines Saturn retrograde in your 9th, so long-term plans quietly align; but Mercury in your 6th House squares Saturn, making paperwork heavy.",
+            "text": "Early week, the Sun in Sagittarius trines Saturn in Aries, so your 6th House effort gets noticed by 10th House authority, while Venus in Scorpio sextiles Mars in Virgo, lighting your 5th House with bold flirtation.",
             "type": "normal"
         },
         {
-            "text": "Wednesday is strongest because Venus in Sagittarius, your 6th House, sextiles Pluto in Aquarius, your 8th, turning a work connection intimate.",
+            "text": "Wednesday is your power day because that Venus-Mars sextile peaks, making messages magnetic.",
             "type": "normal"
         },
         {
-            "text": "Thursday's turning point is Mars in Cancer trining Saturn retrograde in Pisces, your 9th, so bold action finally gets institutional backing.",
+            "text": "Thursday is your hardest day because Venus squares Jupiter retrograde in your 2nd House, warning against buying love or overspending.",
             "type": "normal"
         },
         {
-            "text": "By Friday, Mercury clears the square, and the weekend Moon in Scorpio lights your 5th House, so romance gets a second wind and a real conversation.",
+            "text": "Midweek, Venus slips into Sagittarius, moving affection from secrecy into honest conversation.",
             "type": "normal"
         },
         {
-            "text": "Monday is toughest because Mercury squares Saturn across your 6th and 9th, muddying career and money details.",
+            "text": "Friday's Sun sextile Pluto in Aquarius strengthens 8th House negotiations.",
             "type": "normal"
         },
         {
-            "text": "Write down one boundary with a boss or partner before Thursday's Mars-Saturn trine. Follow for daily updates.",
+            "text": "Saturday's Moon in Scorpio deepens your 5th House, perfect for private romance.",
+            "type": "normal"
+        },
+        {
+            "text": "Sunday's Moon in Sagittarius opens your 6th House to practical routines.",
+            "type": "normal"
+        },
+        {
+            "text": "Choose one task. Breathe. Let clarity settle, Cancer; trust your timing. Follow for daily updates.",
             "type": "normal"
         }
     ],
     "lucky_numbers": [
+        "2",
         "7",
-        "11",
-        "29"
+        "11"
     ],
-    "lucky_color": "Deep Ocean Blue",
-    "monthly_vibe": "Quiet Empowerment",
-    "title": "Cancer Weekly Horoscope November 30, 2026",
-    "youtube_title": "Cancer: Don't Ignore This Cosmic Check #shorts",
-    "youtube_description": "Cancer, Venus in Sagittarius is turning a work connection intimate this week, but Mercury's square to Saturn in your 9th House could tangle the details. I reveal your power day and the one boundary to set before Thursday. Comment your sign and follow for daily updates.",
+    "lucky_color": "Moonlit Silver",
+    "monthly_vibe": "Emotional Clarity",
+    "title": "Cancer Weekly Horoscope December 02, 2026",
+    "youtube_title": "Cancer: The Love Warning Is Real #shorts",
+    "youtube_description": "Cancer, Venus in Scorpio is testing your heart and wallet this week. I reveal the exact day your 5th House ignites and where Saturn rewards your career. Comment your sign.",
     "youtube_tags": [
-        "cancer horoscope",
+        "astrology",
+        "horoscope",
+        "cancer",
         "weekly horoscope",
-        "cancer astrology",
-        "moon ruled cancer",
-        "water sign energy",
-        "venus transit",
-        "mercury square saturn",
-        "mars trine saturn",
-        "zodiac weekly",
-        "cosmic energy",
+        "love horoscope",
+        "career astrology",
+        "water sign",
+        "moon ruled",
+        "venus in scorpio",
         "cancer love",
-        "cancer career"
+        "cosmic energy",
+        "zodiac weekly"
     ],
     "type": "weekly",
     "target": "Cancer",
-    "date": "Nov 30 - Dec 06",
+    "date": "Dec 02 - Dec 08",
     "images": [
         "assets/zodiac_signs/Cancer.jpg"
     ],
