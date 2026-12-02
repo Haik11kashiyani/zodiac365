@@ -1,58 +1,94 @@
 {
-    "script_text": "Taurus, grounded earth sign, November 2026 is not business as usual. Uranus in Gemini transits your second house of income, squaring Saturn in Pisces in your eleventh house. This upends how you earn and who you align with. Venus, your ruler, moves through Scorpio and your seventh house of partnerships, trining Neptune in Pisces. This sparks fated magnetism: singles meet through causes, couples renew intimacy. Jupiter in Leo energizes your fourth house of foundations, supporting a home-based career move. Saturn in Pisces, in your eleventh house, demands structure in long-term finances. Mars in Virgo activates your sixth house of health and routine, bringing disciplined energy but warning against overworking. Watch November 8th for a Full Moon on your identity sector, and November 17th when Mercury enters Sagittarius. Avoid signing binding financial contracts mid-month when hidden terms could surface. Comment your rising sign below to share how these transits land.",
+    "script_text": "Taurus, stop \u2014 one thing you started in June comes back for a second look. Jupiter stations retrograde on December 12 at 13 degrees of Leo, your 4th house of home and family. The move, the renovation, the family negotiation: all of it pauses for review, not collapse. Venus, your ruling planet, holds Scorpio in your 7th house until December 22 \u2014 partners want depth now, not small talk. Single Bulls meet someone transformative once Venus enters your 8th house. Saturn, direct in Aries in your 12th house, sextiles Uranus in your 2nd house of income: invisible work finally pays, earnings jitter. Mars in Virgo fires your 5th house: vitality soars, nerves fray. Watch December 12, the 22nd, and the 24th's Full Moon in Cancer across your 3rd house \u2014 a message rewrites your holiday plans. Avoid co-signing loans while Jupiter sleeps. Comment your moon sign and I'll read your 12th house.",
     "captions_structure": [
         {
-            "text": "TAURUS ALERT",
+            "text": "TAURUS",
             "type": "header"
         },
         {
-            "text": "Taurus, grounded earth sign, November 2026 is not business as usual.",
+            "text": "Taurus, stop \u2014 one thing you started in June comes back for a second look.",
             "type": "normal"
         },
         {
-            "text": "Uranus in Gemini transits your second house of income, squaring Saturn in Pisces in your eleventh house.",
+            "text": "Jupiter stations retrograde on December 12 at 13 degrees of Leo,",
             "type": "normal"
         },
         {
-            "text": "Venus, your ruler, moves through Scorpio and your seventh house of partnerships, trining Neptune in Pisces.",
+            "text": "your 4th house of home and family.",
             "type": "normal"
         },
         {
-            "text": "Jupiter in Leo energizes your fourth house of foundations, supporting a home-based career move.",
+            "text": "The move, the renovation, the family negotiation: all of it pauses for review, not collapse.",
             "type": "normal"
         },
         {
-            "text": "Comment your rising sign below to share how these transits land.",
+            "text": "Venus, your ruling planet, holds Scorpio in your 7th house until December 22 \u2014",
+            "type": "normal"
+        },
+        {
+            "text": "partners want depth now, not small talk.",
+            "type": "normal"
+        },
+        {
+            "text": "Single Bulls meet someone transformative once Venus enters your 8th house.",
+            "type": "normal"
+        },
+        {
+            "text": "Saturn, direct in Aries in your 12th house, sextiles Uranus in your 2nd house of income:",
+            "type": "normal"
+        },
+        {
+            "text": "invisible work finally pays, earnings jitter.",
+            "type": "normal"
+        },
+        {
+            "text": "Mars in Virgo fires your 5th house: vitality soars, nerves fray.",
+            "type": "normal"
+        },
+        {
+            "text": "Watch December 12, the 22nd, and the 24th's Full Moon in Cancer across your 3rd house \u2014",
+            "type": "normal"
+        },
+        {
+            "text": "a message rewrites your holiday plans.",
+            "type": "normal"
+        },
+        {
+            "text": "Avoid co-signing loans while Jupiter sleeps.",
+            "type": "normal"
+        },
+        {
+            "text": "Comment your moon sign and I'll read your 12th house.",
             "type": "normal"
         }
     ],
     "lucky_numbers": [
-        "7",
-        "11",
-        "21"
+        "6",
+        "15",
+        "24"
     ],
-    "lucky_color": "Emerald Green",
-    "monthly_vibe": "Grounded Transformation",
-    "title": "Taurus: Uranus Shakes Your Money House",
-    "youtube_title": "Taurus November 2026: Money and Love Shift #shorts",
-    "youtube_description": "Taurus, your second house of money is about to be electrified by Uranus this November. I reveal exactly how the square to Saturn affects your income and relationships, plus the one date to watch for love. Comment your sign and tell me what you're feeling.",
+    "lucky_color": "Deep Emerald Green",
+    "monthly_vibe": "Quiet Rebuild",
+    "title": "Taurus Monthly Horoscope December 02, 2026",
+    "youtube_title": "Taurus: December Freezes Your Home Plans #shorts",
+    "youtube_description": "Jupiter stations retrograde at 13 degrees of Leo, and for you, Taurus, that lands dead in your 4th house of home and family. This video reveals the exact December date a message rewrites your holiday plans, plus what Venus in Scorpio does to your love life. Comment your sign and I'll read your next month.",
     "youtube_tags": [
+        "taurus",
         "taurus horoscope",
-        "november 2026 astrology",
-        "taurus money forecast",
-        "taurus love predictions",
-        "uranus in gemini",
-        "saturn in pisces",
+        "december horoscope",
+        "astrology",
+        "jupiter retrograde",
         "venus in scorpio",
-        "jupiter in leo",
-        "mars in virgo",
-        "taurus monthly reading",
-        "earth sign astrology",
-        "zodiac transit november"
+        "zodiac signs",
+        "monthly horoscope",
+        "cosmic energy",
+        "love horoscope",
+        "career horoscope",
+        "earth signs"
     ],
     "type": "monthly",
     "target": "Taurus",
-    "date": "November 2026",
+    "date": "December 2026",
     "images": [
         "assets/zodiac_signs/Taurus.jpg"
     ],
