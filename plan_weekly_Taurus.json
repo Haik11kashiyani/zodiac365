@@ -1,50 +1,46 @@
 {
-    "script_text": "Venus is lighting your 7th House this week, and Taurus will feel a romantic or financial domino effect. Early week, the Moon in your 10th House trines your natal Sun, pushing career recognition, while Venus sextiles Saturn in your 9th House, making planning lucky. Tuesday is strongest for work proposals; Wednesday is tricky because Mercury squares your ruling planet Venus, creating miscommunication in money talks. Midweek, Mars enters your 8th House and opposes Uranus, forcing a bold decision about shared resources or debt. Late week, the Sun in your 8th House squares Jupiter, so intimacy and contracts expand but require honesty. The weekend favors slow earthy pleasures. Wednesday is your power day because Mercury stabilizes your 2nd House income ideas. Thursday is your worst day because Mars-Uranus disruption hits your 8th House. As an earth sign, review shared finances before signing. Follow for daily updates.",
-    "captions_structure": [
-        {
-            "text": "TAURUS",
-            "type": "header"
-        },
-        {
-            "text": "Venus is lighting your 7th House this week, and Taurus will feel a romantic or financial domino effect.",
-            "type": "normal"
-        },
-        {
-            "text": "Wednesday is your power day because Mercury stabilizes your 2nd House income ideas.",
-            "type": "normal"
-        }
-    ],
-    "lucky_numbers": [
-        "7",
-        "11",
-        "21"
-    ],
-    "lucky_color": "Emerald Green",
-    "monthly_vibe": "Grounded Power",
-    "title": "Taurus Weekly Horoscope December 02, 2026",
-    "youtube_title": "Taurus: Venus Forces a Choice #shorts",
-    "youtube_description": "Taurus, Venus in your 7th House brings a romantic or financial domino effect this week. I reveal why Wednesday stabilizes income ideas while Thursday tests shared resources. Comment your sign for a personal note.",
-    "youtube_tags": [
-        "astrology",
-        "horoscope",
-        "taurus",
-        "taurus horoscope",
-        "weekly horoscope",
-        "venus transit",
-        "love prediction",
-        "career forecast",
-        "earth sign",
-        "zodiac",
-        "cosmic energy",
-        "moon aspects"
-    ],
-    "type": "weekly",
-    "target": "Taurus",
-    "date": "Dec 02 - Dec 08",
-    "images": [
-        "assets/zodiac_signs/Taurus.jpg"
-    ],
-    "active": true,
-    "status": "pending",
-    "file_name": "plan_weekly_Taurus.json"
+  "script_text": "Taurus, an Earth sign ruled by Venus, faces rupture this week. On Monday, Mercury sextiles your 7th House while Saturn squares your 2nd House, making early money and partnership choices tense unless you set a strict budget. Wednesday brings Venus into your 5th House, igniting love and creative fire, but it also stirs hidden desires. Midweek, Jupiter trine your 1st House offers a surge of vitality, yet Mars opposition your 10th House begins to cloud career visibility. Late week, Uranus squares your 4th House, disrupting home stability and emotional roots. The weekend asks you to rebuild foundations while avoiding impulsive commitments. Best day: Wednesday, because Venus enters your 5th House and ignites love and creativity. Worst day: Sunday, because Mars opposes your 10th House and blocks career momentum. Weekly advice: always ground your desires in tangible action before you speak. Follow me for daily updates.",
+  "captions_structure": [
+    {
+      "text": "TAURUS",
+      "type": "header"
+    },
+    {
+      "text": "First line of the script...",
+      "type": "normal"
+    }
+  ],
+  "lucky_numbers": [
+    "7",
+    "11",
+    "21"
+  ],
+  "lucky_color": "Emerald Green",
+  "monthly_vibe": "Reflective Calm",
+  "title": "Taurus: Rupture, Love, and Career Tension",
+  "youtube_title": "Taurus: Rupture, Love, and Career Tension #shorts",
+  "youtube_description": "Taurus, this week your chart cracks open with Mercury sextile your 7th House and Saturn square your 2nd House, testing money and partnership. Discover how Venus entering your 5th House ignites love while Mars opposes your 10th House blocks career momentum. Comment your sign.",
+  "youtube_tags": [
+    "astrology",
+    "horoscope",
+    "taurus",
+    "weekly forecast",
+    "love",
+    "career",
+    "money",
+    "venus",
+    "mars",
+    "mercury",
+    "saturn",
+    "uranus"
+  ],
+  "type": "weekly",
+  "target": "Taurus",
+  "date": "Dec 03 - Dec 09",
+  "images": [
+    "assets/zodiac_signs/Taurus.jpg"
+  ],
+  "active": true,
+  "status": "uploaded",
+  "file_name": "plan_weekly_Taurus.json"
 }
