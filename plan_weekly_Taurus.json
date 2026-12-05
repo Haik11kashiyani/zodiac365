@@ -1,46 +1,82 @@
 {
-  "script_text": "Taurus, an Earth sign ruled by Venus, faces rupture this week. On Monday, Mercury sextiles your 7th House while Saturn squares your 2nd House, making early money and partnership choices tense unless you set a strict budget. Wednesday brings Venus into your 5th House, igniting love and creative fire, but it also stirs hidden desires. Midweek, Jupiter trine your 1st House offers a surge of vitality, yet Mars opposition your 10th House begins to cloud career visibility. Late week, Uranus squares your 4th House, disrupting home stability and emotional roots. The weekend asks you to rebuild foundations while avoiding impulsive commitments. Best day: Wednesday, because Venus enters your 5th House and ignites love and creativity. Worst day: Sunday, because Mars opposes your 10th House and blocks career momentum. Weekly advice: always ground your desires in tangible action before you speak. Follow me for daily updates.",
-  "captions_structure": [
-    {
-      "text": "TAURUS",
-      "type": "header"
-    },
-    {
-      "text": "First line of the script...",
-      "type": "normal"
-    }
-  ],
-  "lucky_numbers": [
-    "7",
-    "11",
-    "21"
-  ],
-  "lucky_color": "Emerald Green",
-  "monthly_vibe": "Reflective Calm",
-  "title": "Taurus: Rupture, Love, and Career Tension",
-  "youtube_title": "Taurus: Rupture, Love, and Career Tension #shorts",
-  "youtube_description": "Taurus, this week your chart cracks open with Mercury sextile your 7th House and Saturn square your 2nd House, testing money and partnership. Discover how Venus entering your 5th House ignites love while Mars opposes your 10th House blocks career momentum. Comment your sign.",
-  "youtube_tags": [
-    "astrology",
-    "horoscope",
-    "taurus",
-    "weekly forecast",
-    "love",
-    "career",
-    "money",
-    "venus",
-    "mars",
-    "mercury",
-    "saturn",
-    "uranus"
-  ],
-  "type": "weekly",
-  "target": "Taurus",
-  "date": "Dec 03 - Dec 09",
-  "images": [
-    "assets/zodiac_signs/Taurus.jpg"
-  ],
-  "active": true,
-  "status": "uploaded",
-  "file_name": "plan_weekly_Taurus.json"
+    "script_text": "Taurus, Venus is unlocking a career door you thought was permanently closed this week. Monday to Wednesday, Venus sextiles Mars in your 10th House, bringing recognition and a raise discussion. Tuesday, Venus squares Pluto in your 9th House, so avoid impulsive spending and rushed contracts. Wednesday night, the Moon conjuncts Uranus in your 1st House, forcing your Earth sign to act fast. Thursday onward, Venus trines Jupiter in your 2nd House, delivering a concrete money offer. In love, Venus in your 7th House trines the Moon, making the weekend romantic and stabilizing. Thursday is your power day because Venus trines Jupiter in your 2nd House, expanding wealth. Tuesday is your trickiest day because Venus squares Pluto, triggering workplace tension and jealousy. Say no to rushed deals Tuesday, negotiate Thursday, and ground your Venus ruled Earth energy in sensual routines this weekend. Follow for daily updates.",
+    "captions_structure": [
+        {
+            "text": "TAURUS ALERT",
+            "type": "header"
+        },
+        {
+            "text": "Taurus, Venus is unlocking a career door you thought was permanently closed this week.",
+            "type": "normal"
+        },
+        {
+            "text": "Monday to Wednesday, Venus sextiles Mars in your 10th House, bringing recognition and a raise discussion.",
+            "type": "normal"
+        },
+        {
+            "text": "Tuesday, Venus squares Pluto in your 9th House, so avoid impulsive spending and rushed contracts.",
+            "type": "normal"
+        },
+        {
+            "text": "Wednesday night, the Moon conjuncts Uranus in your 1st House, forcing your Earth sign to act fast.",
+            "type": "normal"
+        },
+        {
+            "text": "Thursday onward, Venus trines Jupiter in your 2nd House, delivering a concrete money offer.",
+            "type": "normal"
+        },
+        {
+            "text": "In love, Venus in your 7th House trines the Moon, making the weekend romantic and stabilizing.",
+            "type": "normal"
+        },
+        {
+            "text": "Thursday is your power day because Venus trines Jupiter in your 2nd House, expanding wealth.",
+            "type": "normal"
+        },
+        {
+            "text": "Tuesday is your trickiest day because Venus squares Pluto, triggering workplace tension and jealousy.",
+            "type": "normal"
+        },
+        {
+            "text": "Say no to rushed deals Tuesday, negotiate Thursday, and ground your Venus ruled Earth energy in sensual routines this weekend.",
+            "type": "normal"
+        },
+        {
+            "text": "Follow for daily updates.",
+            "type": "normal"
+        }
+    ],
+    "lucky_numbers": [
+        "6",
+        "10",
+        "24"
+    ],
+    "lucky_color": "Emerald Green",
+    "monthly_vibe": "Steady Expansion",
+    "title": "Taurus Weekly Horoscope December 05, 2026",
+    "youtube_title": "A Money Door Is Opening for Taurus #shorts",
+    "youtube_description": "Taurus, Venus trines Jupiter in your 2nd House this week, and that transit could reveal an unexpected income shift. But will you seize Thursday before a Tuesday square creates a costly mistake? Comment your sign to join the conversation.",
+    "youtube_tags": [
+        "taurus horoscope",
+        "taurus weekly",
+        "weekly horoscope",
+        "astrology",
+        "horoscope",
+        "taurus love prediction",
+        "taurus money outlook",
+        "cosmic energy",
+        "venus energy",
+        "zodiac forecast",
+        "taurus december",
+        "earth sign energy"
+    ],
+    "type": "weekly",
+    "target": "Taurus",
+    "date": "Dec 05 - Dec 11",
+    "images": [
+        "assets/zodiac_signs/Taurus.jpg"
+    ],
+    "active": true,
+    "status": "pending",
+    "file_name": "plan_weekly_Taurus.json"
 }

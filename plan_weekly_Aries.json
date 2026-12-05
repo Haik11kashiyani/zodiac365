@@ -1,46 +1,94 @@
 {
-  "script_text": "Mars, the fiery ruler of your Aries Sun, squares Pluto this week, igniting chaos before you can control it. Early week, Monday brings Mars sextile Jupiter in your tenth House, boosting career confidence. But Tuesday's Moon opposite Saturn in your seventh House makes partnerships tense and commitments heavy. Midweek, Venus conjunct Mars in your fifth House sparks intense romance and creative heat. Late week, Thursday's Sun square Pluto in your first House demands emotional resets. Friday's Moon trine Uranus in your fourth House breaks stale home patterns. Weekend offers Mars opposition Neptune in your tenth House, blurring money goals but opening psychic opportunities. Best day is Wednesday because Venus enters your fifth House, fueling love and romance. Worst day is Tuesday because Moon opposite Saturn in your seventh House blocks clear communication. Weekly advice: channel Mars fire into disciplined morning routines. Follow for daily updates.",
-  "captions_structure": [
-    {
-      "text": "ARIES",
-      "type": "header"
-    },
-    {
-      "text": "Mars, the fiery ruler of your Aries Sun, squares Pluto this week, igniting chaos before you can control it.",
-      "type": "normal"
-    }
-  ],
-  "lucky_numbers": [
-    "7",
-    "11",
-    "21"
-  ],
-  "lucky_color": "Emerald Green",
-  "monthly_vibe": "Reflective & Calm",
-  "title": "Aries Ignites Chaos This Week - Don't Miss",
-  "youtube_title": "Aries: Pluto Square Ignites Chaos #shorts",
-  "youtube_description": "Aries, this week Mars squares Pluto and Venus conjuncts Mars in your fifth House, rewriting love and money. Find out why Wednesday is your power day and Tuesday is your warning. Comment your sign.",
-  "youtube_tags": [
-    "astrology",
-    "horoscope",
-    "aries",
-    "mars",
-    "pluto",
-    "love",
-    "career",
-    "money",
-    "weekly forecast",
-    "tarot",
-    "zodiac",
-    "fate"
-  ],
-  "type": "weekly",
-  "target": "Aries",
-  "date": "Dec 03 - Dec 09",
-  "images": [
-    "assets/zodiac_signs/Aries.jpg"
-  ],
-  "active": true,
-  "status": "uploaded",
-  "file_name": "plan_weekly_Aries.json"
+    "script_text": "Aries, your Fire sign ignites this week as ruling planet Mars storms your 10th House. Monday, Moon squares Saturn in your 1st House, making work feel heavy. Tuesday money stalls, but Wednesday Venus trines Mars, boosting profit and romance. That trine lights your 5th House, making love playful and creativity profitable. Midweek, Mercury enters your 7th House, forming a sextile to Jupiter. One honest talk decides a contract, commitment, or love agreement avoided. Thursday, an opposition from Mars to Moon stirs rivals challenging authority. Friday unlocks intimacy and money through Venus in your 8th House. Weekend Jupiter blesses your 11th House, bringing supportive friends and relief. Best day is Wednesday because Venus trines Mars in your 5th House. Worst day is Thursday, when Mars opposition sparks rivalry and heated reactions. Act boldly Wednesday, pause Thursday, negotiate Friday during Venus conjunction energy. Follow for daily updates.",
+    "captions_structure": [
+        {
+            "text": "ARIES ALERT",
+            "type": "header"
+        },
+        {
+            "text": "Aries, your Fire sign ignites this week as ruling planet Mars storms your 10th House.",
+            "type": "normal"
+        },
+        {
+            "text": "Monday, Moon squares Saturn in your 1st House, making work feel heavy.",
+            "type": "normal"
+        },
+        {
+            "text": "Tuesday money stalls, but Wednesday Venus trines Mars, boosting profit and romance.",
+            "type": "normal"
+        },
+        {
+            "text": "That trine lights your 5th House, making love playful and creativity profitable.",
+            "type": "normal"
+        },
+        {
+            "text": "Midweek, Mercury enters your 7th House, forming a sextile to Jupiter.",
+            "type": "normal"
+        },
+        {
+            "text": "One honest talk decides a contract, commitment, or love agreement avoided.",
+            "type": "normal"
+        },
+        {
+            "text": "Thursday, an opposition from Mars to Moon stirs rivals challenging authority.",
+            "type": "normal"
+        },
+        {
+            "text": "Friday unlocks intimacy and money through Venus in your 8th House.",
+            "type": "normal"
+        },
+        {
+            "text": "Weekend Jupiter blesses your 11th House, bringing supportive friends and relief.",
+            "type": "normal"
+        },
+        {
+            "text": "Best day is Wednesday because Venus trines Mars in your 5th House.",
+            "type": "normal"
+        },
+        {
+            "text": "Worst day is Thursday, when Mars opposition sparks rivalry and heated reactions.",
+            "type": "normal"
+        },
+        {
+            "text": "Act boldly Wednesday, pause Thursday, negotiate Friday during Venus conjunction energy.",
+            "type": "normal"
+        },
+        {
+            "text": "Follow for daily updates.",
+            "type": "normal"
+        }
+    ],
+    "lucky_numbers": [
+        "9",
+        "15",
+        "27"
+    ],
+    "lucky_color": "Crimson Red",
+    "monthly_vibe": "Bold Fire Momentum",
+    "title": "Aries Weekly Horoscope December 05, 2026",
+    "youtube_title": "Aries, Mars Is Shaking Your Week #shorts",
+    "youtube_description": "Aries, Mars and Venus are colliding with a powerful opposition this week, and that transit could flip a career decision and a love agreement. Wednesday looks electric, but Thursday carries a warning you need to hear before acting. Comment your sign and tell me if this Mars energy already feels intense.",
+    "youtube_tags": [
+        "aries horoscope",
+        "aries weekly horoscope",
+        "aries forecast",
+        "mars transit",
+        "venus trine",
+        "aries love horoscope",
+        "aries career horoscope",
+        "weekly horoscope",
+        "astrology forecast",
+        "fire sign horoscope",
+        "cosmic energy",
+        "december horoscope"
+    ],
+    "type": "weekly",
+    "target": "Aries",
+    "date": "Dec 05 - Dec 11",
+    "images": [
+        "assets/zodiac_signs/Aries.jpg"
+    ],
+    "active": true,
+    "status": "pending",
+    "file_name": "plan_weekly_Aries.json"
 }
