@@ -1,40 +1,44 @@
 {
-  "script_text": "Stop, Aries, the stars are screaming at you right now. Mars, your ruling planet, forms a tense square to the Moon in your 7th House of Partnerships, sparking sharp words over unspoken needs. Venus in your 10th House of Career makes a supportive trine to Saturn, grounding your fire element ambitions into a real promotion opportunity. If you're taken, expect a late-night confrontation that finally clears old buried resentment. If you're single, a direct conversation after sunset could ignite surprising chemistry. In your 2nd House of Money, Jupiter's sextile to Mercury sharpens negotiations, so ask for that raise before noon sharp and lock in the contract immediately. Avoid impulsive messages from your 1st House; a sudden blessing arrives through an older mentor offering unexpected financial backing and public recognition. Follow for tomorrow's reading and comment your rising sign below, please.",
+  "script_text": "Stop! Aries, the stars are screaming at you right now. Transiting Mars in Aquarius forms a tense square to the Moon in your 8th House, stirring hidden money and loyalty issues. Venus in Scorpio trines your ruling planet Mars in the 5th House, igniting your Fire element and demanding an honest, passionate response. In love, that Venus trine sparks intense attraction for single Aries, but taken Aries must avoid a jealous power struggle tonight. Your partner will test your patience in the 7th House. For career and money, Mars square the Moon hits your 2nd House of income, warning against an impulsive purchase or hasty contract signature. A sextile from Mercury to your 10th House brings a profitable lead if you negotiate calmly. Avoid reacting from your 1st House pride, because an unexpected blessing arrives through restraint, not force. Follow for tomorrow's reading.",
   "captions_structure": [
     {
-      "text": "ARIES",
+      "text": "ARIES ALERT",
       "type": "header"
     },
     {
-      "text": "Stop, Aries, the stars are screaming at you right now.",
+      "text": "Stop! Aries, the stars are screaming at you right now.",
       "type": "normal"
     },
     {
-      "text": "Mars, your ruling planet, forms a tense square to the Moon in your 7th House of Partnerships, sparking sharp words over unspoken needs.",
+      "text": "Transiting Mars in Aquarius forms a tense square to the Moon in your 8th House, stirring hidden money and loyalty issues.",
       "type": "normal"
     },
     {
-      "text": "Venus in your 10th House of Career makes a supportive trine to Saturn, grounding your fire element ambitions into a real promotion opportunity.",
+      "text": "Venus in Scorpio trines your ruling planet Mars in the 5th House, igniting your Fire element and demanding an honest, passionate response.",
       "type": "normal"
     },
     {
-      "text": "If you're taken, expect a late-night confrontation that finally clears old buried resentment.",
+      "text": "In love, that Venus trine sparks intense attraction for single Aries, but taken Aries must avoid a jealous power struggle tonight.",
       "type": "normal"
     },
     {
-      "text": "If you're single, a direct conversation after sunset could ignite surprising chemistry.",
+      "text": "Your partner will test your patience in the 7th House.",
       "type": "normal"
     },
     {
-      "text": "In your 2nd House of Money, Jupiter's sextile to Mercury sharpens negotiations, so ask for that raise before noon sharp and lock in the contract immediately.",
+      "text": "For career and money, Mars square the Moon hits your 2nd House of income, warning against an impulsive purchase or hasty contract signature.",
       "type": "normal"
     },
     {
-      "text": "Avoid impulsive messages from your 1st House; a sudden blessing arrives through an older mentor offering unexpected financial backing and public recognition.",
+      "text": "A sextile from Mercury to your 10th House brings a profitable lead if you negotiate calmly.",
       "type": "normal"
     },
     {
-      "text": "Follow for tomorrow's reading and comment your rising sign below, please.",
+      "text": "Avoid reacting from your 1st House pride, because an unexpected blessing arrives through restraint, not force.",
+      "type": "normal"
+    },
+    {
+      "text": "Follow for tomorrow's reading.",
       "type": "normal"
     }
   ],
@@ -43,28 +47,27 @@
     "17",
     "27"
   ],
-  "lucky_color": "Crimson Red",
-  "monthly_vibe": "Bold Action",
-  "title": "Aries Daily Horoscope December 05, 2026",
-  "youtube_title": "Aries: Mars Square Changes Everything #shorts",
-  "youtube_description": "Aries, Mars squares the Moon in your 7th House today, so I'm revealing why this tension could clear a buried resentment in love. I also break down Venus trine Saturn in your 10th House and the exact money move Jupiter highlights in your 2nd House. Comment your sign and tell me your rising sign to lock in tomorrow's reading.",
+  "lucky_color": "Scarlet Red",
+  "monthly_vibe": "Fiery Transformation",
+  "title": "Aries Daily Horoscope December 06, 2026",
+  "youtube_title": "Aries - Don't Ignore This Mars Square #shorts",
+  "youtube_description": "Aries, Mars is squaring the Moon in your 8th House and Venus is trining your ruling planet Mars, so this is not a day to react on impulse. I reveal exactly where the jealous test in love and the risky money move in your 2nd House could cost you. Comment your sign if this hit you.",
   "youtube_tags": [
     "aries horoscope",
-    "aries daily horoscope",
-    "aries love prediction",
-    "aries career prediction",
-    "aries money horoscope",
-    "aries december 2026",
-    "mars ruling planet",
-    "fire sign energy",
-    "cosmic guidance",
-    "daily astrology",
-    "zodiac signs",
-    "horoscope today"
+    "aries today",
+    "daily horoscope",
+    "astrology readings",
+    "mars square moon",
+    "aries love",
+    "aries career",
+    "venus trine mars",
+    "zodiac forecast",
+    "cosmic energy",
+    "aries december"
   ],
   "type": "daily",
   "target": "Aries",
-  "date": "December 05, 2026",
+  "date": "December 06, 2026",
   "images": [
     "assets/zodiac_signs/Aries.jpg"
   ],
