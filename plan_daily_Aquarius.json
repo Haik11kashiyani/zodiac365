@@ -1,78 +1,70 @@
 {
-  "script_text": "Stop! Aquarius, Uranus is electrifying your 1st House right now. Mars forms a tense square to your ruling planet Uranus, stirring restlessness in your 1st House of identity, while Saturn steadies your 10th House of career. As an air sign, your quick mind races ahead under Venus sextile to the Moon in your 11th House of friendships. In love, an unexpected late-night message suddenly reopens a recent conversation and tempts you to overthink every word. If single, a fellow air sign sparks instant mental chemistry, so keep your phone close. In career and money, Saturn in your 10th House rewards quiet consistency over risky gambles. Double-check your 2nd House budget carefully, because a small unexpected bill surfaces before noon. Avoid blurting a blunt truth tonight that could damage a valuable alliance. Follow for tomorrow's reading and subscribe for this week.",
+  "script_text": "Stop! Aquarius, the stars are screaming at you right now and Uranus feels it first. Transiting Mars in your 2nd House forms a tense square to your ruling planet Uranus in your 4th House, sparking sudden tension around income, home security, and family conversations. As an Air sign ruled by Uranus, you crave mental distance, yet this aspect demands you say the uncomfortable truth out loud. In love, Venus in your 5th House makes a soft sextile to the Moon, bringing playful chemistry and a flirty message that could deepen fast. For career and money, the Sun conjunct Mercury in your 10th House sharpens your public reputation and forces a bold negotiation about your worth. Avoid rushing payments or signing contracts late tonight, because Neptune in your 2nd House can blur the fine print and drain your resources. Follow for tomorrow's reading, because this transit intensifies all week.",
   "captions_structure": [
     {
       "text": "AQUARIUS ALERT",
       "type": "header"
     },
     {
-      "text": "Stop! Aquarius, Uranus is electrifying your 1st House right now.",
+      "text": "Stop! Aquarius, the stars are screaming at you right now and Uranus feels it first.",
       "type": "normal"
     },
     {
-      "text": "Mars forms a tense square to your ruling planet Uranus, stirring restlessness in your 1st House of identity, while Saturn steadies your 10th House of career.",
+      "text": "Transiting Mars in your 2nd House forms a tense square to your ruling planet Uranus in your 4th House, sparking sudden tension around income, home security, and family conversations.",
       "type": "normal"
     },
     {
-      "text": "As an air sign, your quick mind races ahead under Venus sextile to the Moon in your 11th House of friendships.",
+      "text": "As an Air sign ruled by Uranus, you crave mental distance, yet this aspect demands you say the uncomfortable truth out loud.",
       "type": "normal"
     },
     {
-      "text": "In love, an unexpected late-night message suddenly reopens a recent conversation and tempts you to overthink every word.",
+      "text": "In love, Venus in your 5th House makes a soft sextile to the Moon, bringing playful chemistry and a flirty message that could deepen fast.",
       "type": "normal"
     },
     {
-      "text": "If single, a fellow air sign sparks instant mental chemistry, so keep your phone close.",
+      "text": "For career and money, the Sun conjunct Mercury in your 10th House sharpens your public reputation and forces a bold negotiation about your worth.",
       "type": "normal"
     },
     {
-      "text": "In career and money, Saturn in your 10th House rewards quiet consistency over risky gambles.",
+      "text": "Avoid rushing payments or signing contracts late tonight, because Neptune in your 2nd House can blur the fine print and drain your resources.",
       "type": "normal"
     },
     {
-      "text": "Double-check your 2nd House budget carefully, because a small unexpected bill surfaces before noon.",
-      "type": "normal"
-    },
-    {
-      "text": "Avoid blurting a blunt truth tonight that could damage a valuable alliance.",
-      "type": "normal"
-    },
-    {
-      "text": "Follow for tomorrow's reading and subscribe for this week.",
+      "text": "Follow for tomorrow's reading, because this transit intensifies all week.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
     "7",
-    "11",
-    "21"
+    "23",
+    "42"
   ],
   "lucky_color": "Electric Violet",
-  "monthly_vibe": "Electric Transformation",
-  "title": "Aquarius Daily Horoscope December 06, 2026",
-  "youtube_title": "Aquarius - Don't Ignore This Uranus Warning #shorts",
-  "youtube_description": "Aquarius, Mars is squaring your ruling planet Uranus in your 1st House while Venus sextiles the Moon in your 11th House, and that mix hit your love and money at once. Discover why a sudden late-night message matters and what Saturn in your 10th House wants you to fix before noon. Comment your sign and share where this transit hit you hardest.",
+  "monthly_vibe": "Bold Innovation",
+  "title": "Aquarius Daily Horoscope December 07, 2026",
+  "youtube_title": "Something Big Is Coming for Aquarius #shorts",
+  "youtube_description": "Aquarius, Mars square Uranus is stirring your 2nd and 4th Houses, and what you say about money and home could change everything this week. This reading reveals the love message, career negotiation, and warning behind that transit before it peaks. Comment your sign so you do not miss your next cosmic update.",
   "youtube_tags": [
     "aquarius horoscope",
     "daily horoscope",
-    "aquarius today",
+    "aquarius december",
     "uranus transit",
+    "mars square uranus",
     "love prediction",
-    "career prediction",
+    "career horoscope",
     "cosmic energy",
-    "zodiac signs",
-    "aquarius reading",
-    "horoscope reading",
-    "aquarius love"
+    "air sign reading",
+    "zodiac forecast",
+    "aquarius vibes",
+    "daily astrology"
   ],
   "type": "daily",
   "target": "Aquarius",
-  "date": "December 06, 2026",
+  "date": "December 07, 2026",
   "images": [
     "assets/zodiac_signs/Aquarius.jpg"
   ],
   "active": true,
-  "status": "error",
-  "file_name": "plan_daily_Aquarius.json",
-  "error_reason": "Upload failed"
+  "status": "uploaded",
+  "file_name": "plan_daily_Aquarius.json"
 }

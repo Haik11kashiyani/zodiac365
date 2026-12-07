@@ -1,58 +1,78 @@
 {
-    "script_text": "Do you hear the silent pulse of numbers inside fate? Lucky Numbers are not random digits; they are Mercury-ruled Air codes that align your choices with destiny's geometry. They pulse through your natal chart's angles. On November 29, 2026, Mercury in Sagittarius trines your 5th House, so for all signs love turns bold: if single, ask them out; if partnered, plan a surprise. In your 10th House, Mars square Saturn warns career delays, but a financial offer hidden in the 8th House arrives by Thursday. A sextile from Jupiter to your 2nd House multiplies savings when you act early. Because Mercury's Retrograde shadow lingers in your 7th House, old lovers return, and the North Node in Aries pushes you toward honest desire. Chiron in the 12th House asks you to heal a fear of being seen. Carry emerald green and journal your first instinct. Comment your sign for the digit.",
+    "script_text": "Stop ignoring repeating numbers, because Jupiter is aligning with your fate today. Lucky Numbers are occult frequencies ruled by Jupiter, planet of expansion and fortune. They move through your Fire element and activate your 7th House of partnership and destiny. When Jupiter trines the Moon in your 10th House, a career door opens through surprising timing. In love, Venus conjunct Neptune in your 1st House makes a new connection feel instantly fated. A Mercury-Pluto sextile in your 2nd House reveals hidden money from an overlooked source. Yet Jupiter squares Chiron in your 8th House, exposing karmic fear around trusting fate with shared resources. Your North Node in Pisces demands surrender and intuition, not anxious control over signs and synchronicity. Write repeating numbers down today and act on the clearest one within twenty-four hours. Comment your sign and share your repeating number to claim this energy.",
     "captions_structure": [
         {
-            "text": "LUCKY NUMBERS",
+            "text": "LUCKY NUMBERS ALERT",
             "type": "header"
         },
         {
-            "text": "Do you hear the silent pulse of numbers inside fate?",
+            "text": "Stop ignoring repeating numbers, because Jupiter is aligning with your fate today.",
             "type": "normal"
         },
         {
-            "text": "Mercury-ruled Air codes align your choices with destiny's geometry.",
+            "text": "Lucky Numbers are occult frequencies ruled by Jupiter, planet of expansion and fortune.",
             "type": "normal"
         },
         {
-            "text": "Mercury in Sagittarius trines your 5th House: love turns bold.",
+            "text": "They move through your Fire element and activate your 7th House of partnership and destiny.",
             "type": "normal"
         },
         {
-            "text": "Mars square Saturn tests your 10th House career and money.",
+            "text": "When Jupiter trines the Moon in your 10th House, a career door opens through surprising timing.",
             "type": "normal"
         },
         {
-            "text": "Comment your sign for the digit.",
+            "text": "In love, Venus conjunct Neptune in your 1st House makes a new connection feel instantly fated.",
+            "type": "normal"
+        },
+        {
+            "text": "A Mercury-Pluto sextile in your 2nd House reveals hidden money from an overlooked source.",
+            "type": "normal"
+        },
+        {
+            "text": "Yet Jupiter squares Chiron in your 8th House, exposing karmic fear around trusting fate with shared resources.",
+            "type": "normal"
+        },
+        {
+            "text": "Your North Node in Pisces demands surrender and intuition, not anxious control over signs and synchronicity.",
+            "type": "normal"
+        },
+        {
+            "text": "Write repeating numbers down today and act on the clearest one within twenty-four hours.",
+            "type": "normal"
+        },
+        {
+            "text": "Comment your sign and share your repeating number to claim this energy.",
             "type": "normal"
         }
     ],
     "lucky_numbers": [
         "7",
-        "29",
-        "11"
+        "11",
+        "21"
     ],
     "lucky_color": "Emerald Green",
-    "monthly_vibe": "Hidden Alignment",
-    "title": "Lucky Numbers Reveal Hidden Digit",
-    "youtube_title": "Lucky Numbers Reveal Hidden Digit #shorts",
-    "youtube_description": "Mercury's Sagittarius trine is activating Lucky Numbers' 5th House of love today, while Mars square Saturn creates a career test in the 10th House. I'm revealing the hidden digit and the money opportunity waiting in your 8th House. Comment your sign to unlock it.",
+    "monthly_vibe": "Fated Fortune",
+    "title": "Lucky Numbers Special Horoscope December 07, 2026",
+    "youtube_title": "The Stars Are Warning Lucky Numbers... #shorts",
+    "youtube_description": "Lucky Numbers seekers, Jupiter is trining the Moon in your 10th House today and your repeating numbers are not coincidences. This prediction reveals where love, hidden money, and a fated career opening are being activated for you right now. Comment your sign and tell me which number keeps following you.",
     "youtube_tags": [
         "astrology",
         "horoscope",
         "lucky numbers",
-        "mercury transit",
-        "numerology",
+        "lucky numbers today",
         "cosmic energy",
-        "love prediction",
-        "career astrology",
+        "jupiter transit",
         "daily horoscope",
-        "north node",
-        "chiron healing",
-        "hidden digits"
+        "fated numbers",
+        "spiritual signs",
+        "love horoscope",
+        "money horoscope",
+        "zodiac luck"
     ],
     "type": "special",
     "target": "Lucky Numbers",
-    "date": "2026-11-29",
+    "date": "2026-12-07",
     "images": [],
     "active": true,
     "status": "pending",
