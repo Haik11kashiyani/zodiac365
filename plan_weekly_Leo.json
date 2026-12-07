@@ -1,66 +1,90 @@
 {
-    "script_text": "Leo, your private world is cracking open. Ruled by the Sun and fueled by Fire, your Scorpio Sun in the 4th House squares Pluto in Aquarius in the 7th House early week, exposing a love power struggle and a home money deal; Tuesday is tense, Monday steadier. Midweek, Venus conjuncts your Sun in the 4th House, turning intimacy into a commitment conversation and boosting a private partnership. Thursday's Full Moon in Gemini lights your 11th House, bringing a career opportunity through a friend or network, while Saturn in Aries in your 9th House demands clear terms. Friday is your power day because the Full Moon activates your 11th House and Venus conjuncts your Sun. Sunday is your worst day because Venus squares Pluto in your 4th and 7th Houses, pressuring love too. Protect your energy and read the fine print. Follow now for daily updates.",
+    "script_text": "Leo, this dramatic week puts your ruling Sun in a fiery spotlight. Early week, Mercury in your 5th House sextiles Pluto in your 7th House. This fuels intense love, honest attraction, and magnetic conversations through Tuesday evening. Tuesday feels tense as Mars squares Saturn, delaying important risky money decisions. Midweek turning point strikes powerfully Thursday, when Venus enters your 10th House. Venus trines Jupiter in your 1st House, expanding public career recognition beautifully. Late week, the full Moon in your 11th House activates friends and plans. Weekend romance strengthens under a Sun Venus conjunction in your 5th House. Sunday crowns your fire sign energy with confident visibility and real rewards. Wednesday is your power day because Mercury sextiles Pluto for creative breakthroughs. Monday is worst because Mars squares Saturn, testing patience and finances. Lead boldly with fire, choosing your words carefully. Follow for daily updates.",
     "captions_structure": [
         {
-            "text": "LEO",
+            "text": "LEO ALERT",
             "type": "header"
         },
         {
-            "text": "Leo, your private world is cracking open.",
+            "text": "Leo, this dramatic week puts your ruling Sun in a fiery spotlight.",
             "type": "normal"
         },
         {
-            "text": "Ruled by the Sun and fueled by Fire, your Scorpio Sun in the 4th House squares Pluto in Aquarius in the 7th House early week, exposing a love power struggle and a home money deal; Tuesday is tense, Monday steadier.",
+            "text": "Early week, Mercury in your 5th House sextiles Pluto in your 7th House.",
             "type": "normal"
         },
         {
-            "text": "Midweek, Venus conjuncts your Sun in the 4th House, turning intimacy into a commitment conversation and boosting a private partnership.",
+            "text": "This fuels intense love, honest attraction, and magnetic conversations through Tuesday evening.",
             "type": "normal"
         },
         {
-            "text": "Thursday's Full Moon in Gemini lights your 11th House, bringing a career opportunity through a friend or network, while Saturn in Aries in your 9th House demands clear terms.",
+            "text": "Tuesday feels tense as Mars squares Saturn, delaying important risky money decisions.",
             "type": "normal"
         },
         {
-            "text": "Friday is your power day because the Full Moon activates your 11th House and Venus conjuncts your Sun.",
+            "text": "Midweek turning point strikes powerfully Thursday, when Venus enters your 10th House.",
             "type": "normal"
         },
         {
-            "text": "Sunday is your worst day because Venus squares Pluto in your 4th and 7th Houses, pressuring love too.",
+            "text": "Venus trines Jupiter in your 1st House, expanding public career recognition beautifully.",
             "type": "normal"
         },
         {
-            "text": "Protect your energy and read the fine print. Follow now for daily updates.",
+            "text": "Late week, the full Moon in your 11th House activates friends and plans.",
+            "type": "normal"
+        },
+        {
+            "text": "Weekend romance strengthens under a Sun Venus conjunction in your 5th House.",
+            "type": "normal"
+        },
+        {
+            "text": "Sunday crowns your fire sign energy with confident visibility and real rewards.",
+            "type": "normal"
+        },
+        {
+            "text": "Wednesday is your power day because Mercury sextiles Pluto for creative breakthroughs.",
+            "type": "normal"
+        },
+        {
+            "text": "Monday is worst because Mars squares Saturn, testing patience and finances.",
+            "type": "normal"
+        },
+        {
+            "text": "Lead boldly with fire, choosing your words carefully.",
+            "type": "normal"
+        },
+        {
+            "text": "Follow for daily updates.",
             "type": "normal"
         }
     ],
     "lucky_numbers": [
         "7",
-        "11",
-        "21"
+        "19",
+        "27"
     ],
-    "lucky_color": "Royal Gold",
-    "monthly_vibe": "Radiant Shift",
-    "title": "Leo Weekly Horoscope November 19, 2026",
-    "youtube_title": "Leo - Don't Ignore This Week #shorts",
-    "youtube_description": "Leo, your Scorpio Sun squares Pluto in the 7th House before Venus conjuncts your Sun in the 4th House, exposing a love-and-money power struggle. The Gemini Full Moon in your 11th House then brings a career opportunity through your circle. Comment your sign if this hits.",
+    "lucky_color": "Burnished Gold",
+    "monthly_vibe": "Bold Fiery Focus",
+    "title": "Leo Weekly Horoscope December 07, 2026",
+    "youtube_title": "Leo, The Stars Are Warning You #shorts",
+    "youtube_description": "Leo, your ruling Sun ignites a fiery spotlight this week as Venus enters your 10th House and trines Jupiter. Early Mars squaring Saturn may delay money decisions, but Wednesday brings a powerful Mercury sextile for love and breakthroughs. Comment your sign if this resonates with you.",
     "youtube_tags": [
-        "leo",
         "leo horoscope",
+        "leo weekly",
+        "leo forecast",
+        "december horoscope",
         "weekly horoscope",
-        "astrology",
-        "zodiac signs",
-        "sun square pluto",
-        "venus conjunct sun",
-        "full moon gemini",
-        "fire signs",
-        "love prediction",
-        "career horoscope",
-        "november 2026"
+        "sun transit",
+        "venus 10th house",
+        "leo love",
+        "leo career",
+        "leo money",
+        "fire sign",
+        "astrology weekly"
     ],
     "type": "weekly",
     "target": "Leo",
-    "date": "Nov 19 - Nov 25",
+    "date": "Dec 07 - Dec 13",
     "images": [
         "assets/zodiac_signs/Leo.jpg"
     ],
