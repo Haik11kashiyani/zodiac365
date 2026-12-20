@@ -1,12 +1,12 @@
 {
-  "script_text": "Stop! Pisces, the stars are screaming at you right now. Jupiter, your ruling planet, forms a flowing trine to Neptune, awakening your 5th House of romance and creative flow, while the Water element in your chart sharpens intuition. Saturn then squares your 8th House of shared resources, and Mars opposes your 1st House of self, stirring tension between trust and autonomy. In love, your emotional sincerity is magnetic, so let your guard down and trust the one who sees your depths. If taken, jealousy may flare over a partner's need for freedom. For career and money, your 10th House of reputation receives a boost from the Jupiter-Neptune flow, so pitch that bold project now; your 2nd House of money also turns fertile, bringing unexpected income. Avoid clinging to what you can't control, but expect an unexpected gift of closure and emotional release. Follow for tomorrow's reading.",
+  "script_text": "Stop! Pisces, the stars are screaming at you right now, and they are restless. Mercury is forming a tense square to your ruling planet Neptune, activating your 12th House, while Venus sextiles Neptune in your 4th House. This Water sign energy blurs boundaries, so trust quiet intuition over loud proof. In love, if you're taken, avoid jealousy and listen more than you defend; if single, your dreamy aura attracts intense, escapist partners. Boundaries are thin now, so don't let a partner's mood become your compass or your guide. In career and money, your 6th House of work needs Neptune's subtle guidance, so pursue a service role involving healing or spiritual insight. Your 11th House of networks may bring a lucrative side connection if you pitch a creative healing project. A warning: don't vanish when conflict rises. Follow for tomorrow's reading.",
   "captions_structure": [
     {
       "text": "PISCES",
       "type": "header"
     },
     {
-      "text": "Stop! Pisces, the stars are screaming at you right now.",
+      "text": "Stop! Pisces, the stars are screaming at you right now, and they are restless.",
       "type": "normal"
     }
   ],
@@ -16,31 +16,32 @@
     "21"
   ],
   "lucky_color": "Emerald Green",
-  "monthly_vibe": "Reflective & Calm",
-  "title": "Pisces Daily Horoscope December 16, 2026",
-  "youtube_title": "Pisces \u2014 The Stars Are Screaming #shorts",
-  "youtube_description": "Pisces, the cosmos is putting a trine between Jupiter and Neptune on December 16, 2026, and I'm about to reveal how it hits your 5th House of love and your 10th House of career. Find out the secret financial shift and the love warning you can't ignore. Comment your sign to get your own daily forecast.",
+  "monthly_vibe": "Reflective Calm",
+  "title": "Pisces: The Stars Are Screaming Now",
+  "youtube_title": "Pisces: The Stars Are Screaming Now #shorts",
+  "youtube_description": "Pisces, did you feel the Mercury square Neptune pressure activating your 12th House? This daily reading reveals the love and career shifts hidden in the Water sign's boundary-blurring energy. Comment your sign to get your next prediction.",
   "youtube_tags": [
-    "pisces horoscope",
-    "pisces astrology",
+    "astrology",
+    "horoscope",
+    "pisces",
+    "mercury",
+    "neptune",
+    "pisces love",
+    "pisces career",
     "daily horoscope",
     "water sign",
-    "jupiter trine",
-    "neptune aspect",
-    "love prediction",
-    "career forecast",
-    "free daily",
-    "astrology today",
-    "pisces today",
-    "horoscope reading"
+    "12th house",
+    "mercury square",
+    "neptune aspects"
   ],
   "type": "daily",
   "target": "Pisces",
-  "date": "December 16, 2026",
+  "date": "December 20, 2026",
   "images": [
     "assets/zodiac_signs/Pisces.jpg"
   ],
   "active": true,
-  "status": "uploaded",
-  "file_name": "plan_daily_Pisces.json"
+  "status": "error",
+  "file_name": "plan_daily_Pisces.json",
+  "error_reason": "Upload failed"
 }
