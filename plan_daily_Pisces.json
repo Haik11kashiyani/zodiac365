@@ -1,12 +1,12 @@
 {
-  "script_text": "Stop! Pisces, the stars are screaming at you right now, and they are restless. Mercury is forming a tense square to your ruling planet Neptune, activating your 12th House, while Venus sextiles Neptune in your 4th House. This Water sign energy blurs boundaries, so trust quiet intuition over loud proof. In love, if you're taken, avoid jealousy and listen more than you defend; if single, your dreamy aura attracts intense, escapist partners. Boundaries are thin now, so don't let a partner's mood become your compass or your guide. In career and money, your 6th House of work needs Neptune's subtle guidance, so pursue a service role involving healing or spiritual insight. Your 11th House of networks may bring a lucrative side connection if you pitch a creative healing project. A warning: don't vanish when conflict rises. Follow for tomorrow's reading.",
+  "script_text": "Stop! Pisces, the stars are screaming at you right now. Saturn is forming a tense square to Neptune, your ruling planet and the water element, igniting your 4th House of home and roots. This clash demands honest release before the 8th House of shared resources, while the friction ripples through your 5th House of creativity and your 9th House of travel. In love, your compassionate nature is under stress; avoid clinging to old illusions in the 7th House, because partnerships need clear boundaries and authentic presence. With this pressure in the 10th House, delay a major career move; instead finalize one concrete task, since your 2nd House of money needs grounded choices and practical steps. A warning: don't let escape dissolve your finances, or the 12th House will drain your resources and leave you spiritually ungrounded. Follow for tomorrow's reading.",
   "captions_structure": [
     {
       "text": "PISCES",
       "type": "header"
     },
     {
-      "text": "Stop! Pisces, the stars are screaming at you right now, and they are restless.",
+      "text": "Stop! Pisces, the stars are screaming at you right now.",
       "type": "normal"
     }
   ],
@@ -16,32 +16,31 @@
     "21"
   ],
   "lucky_color": "Emerald Green",
-  "monthly_vibe": "Reflective Calm",
-  "title": "Pisces: The Stars Are Screaming Now",
-  "youtube_title": "Pisces: The Stars Are Screaming Now #shorts",
-  "youtube_description": "Pisces, did you feel the Mercury square Neptune pressure activating your 12th House? This daily reading reveals the love and career shifts hidden in the Water sign's boundary-blurring energy. Comment your sign to get your next prediction.",
+  "monthly_vibe": "Emotional Depth",
+  "title": "Pisces Daily Horoscope December 23, 2026",
+  "youtube_title": "Pisces: The Square You Can't Ignore #shorts",
+  "youtube_description": "Pisces, Saturn is forming a tense square to Neptune, your ruling planet, igniting your 4th and 8th Houses. Find out how this water-element clash changes love in the 7th House and career pressure in the 10th House. Comment your sign.",
   "youtube_tags": [
+    "pisces",
     "astrology",
     "horoscope",
-    "pisces",
-    "mercury",
+    "pisces daily",
+    "dec 23 2026",
     "neptune",
-    "pisces love",
-    "pisces career",
-    "daily horoscope",
-    "water sign",
-    "12th house",
-    "mercury square",
-    "neptune aspects"
+    "saturn square",
+    "water element",
+    "love prediction",
+    "career astrology",
+    "free horoscope",
+    "daily forecast"
   ],
   "type": "daily",
   "target": "Pisces",
-  "date": "December 20, 2026",
+  "date": "December 23, 2026",
   "images": [
     "assets/zodiac_signs/Pisces.jpg"
   ],
   "active": true,
-  "status": "error",
-  "file_name": "plan_daily_Pisces.json",
-  "error_reason": "Upload failed"
+  "status": "uploaded",
+  "file_name": "plan_daily_Pisces.json"
 }
