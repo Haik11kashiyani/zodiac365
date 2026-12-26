@@ -1,42 +1,62 @@
 {
-  "script_text": "Stop! Aries, Mars, your ruling planet, is screaming a red alert through the heavens. Mars forms a tense opposition to Pluto in your 1st House, igniting friction in your identity and presence. Saturn squares your Sun in your 10th House, forcing a career reckoning. This Fire trine to Jupiter in your 7th House brings restless relationship energy and a magnetic pull. In love, you will attract someone intense but must avoid old baggage. Your 7th House trine signals a magnetic bond that demands honesty and loyalty, and you can expect a passionate connection that forces you to grow. In career and money, your 10th House crisis means a public reset; update your strategy or stall. This planetary pressure in your 10th House also warns against impulsive launches, so delay major purchases until the square eases. Avoid overpromising; a hidden blessing arrives through structured rest. Follow for tomorrow's reading.",
+  "script_text": "Stop, Aries \u2014 Mars, your ruling planet, is squaring Saturn in your sign right now, and the stars are screaming at you. Saturn sits conjunct your Sun in your 1st House of Self, pressing down while the Capricorn Sun blazes through your 10th House of Career, locked in a stern square that demands patience over panic. In love, generous Jupiter in Leo trines your fire from your 5th House of Romance \u2014 singles, a bold flirtation could ignite tonight; if taken, plan something spontaneous before moonrise. Career-wise, that Capricorn Sun rewards disciplined action in your 10th House: submit the proposal, chase the invoice, state your price out loud. One warning \u2014 Neptune conjunct your Sun fogs the fine print today, so double-check before you sign anything. Follow for tomorrow's reading, Aries; Saturn's grip loosens at dawn.",
   "captions_structure": [
     {
-      "text": "ARIES",
+      "text": "ARIES ALERT",
       "type": "header"
     },
     {
-      "text": "Stop! Aries, Mars, your ruling planet, is screaming a red alert through the heavens.",
+      "text": "Stop \u2014 Mars, your ruling planet, is squaring Saturn in your sign right now, and the stars are screaming at you.",
+      "type": "normal"
+    },
+    {
+      "text": "Saturn conjunct your Sun in your 1st House squares the Capricorn Sun in your 10th House of Career \u2014 patience over panic.",
+      "type": "normal"
+    },
+    {
+      "text": "Jupiter in Leo trines your fire from your 5th House of Romance \u2014 singles, a bold flirtation could ignite tonight.",
+      "type": "normal"
+    },
+    {
+      "text": "Capricorn Sun in your 10th House: submit the proposal, chase the invoice, state your price out loud.",
+      "type": "normal"
+    },
+    {
+      "text": "Neptune conjunct your Sun fogs fine print \u2014 double-check before signing anything today.",
+      "type": "normal"
+    },
+    {
+      "text": "Follow for tomorrow's reading, Aries \u2014 Saturn's grip loosens at dawn.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
     "7",
-    "11",
-    "21"
+    "13",
+    "29"
   ],
-  "lucky_color": "Crimson Red",
-  "monthly_vibe": "Fiery Reckoning",
-  "title": "Aries: Mars Red Alert Rising",
-  "youtube_title": "Aries Must See Mars Red Alert #shorts",
-  "youtube_description": "Aries, Mars is in a tense opposition to Pluto in your 1st House, and Saturn squares your Sun in the 10th. This reveals the love and career reset you must face today. Comment your sign.",
+  "lucky_color": "Scarlet Red",
+  "monthly_vibe": "Focused Reinvention",
+  "title": "Aries Daily Horoscope December 26, 2026",
+  "youtube_title": "Aries \u2014 Saturn Just Conjuncted Your Sun #shorts",
+  "youtube_description": "Aries, Saturn conjunct your Sun in your 1st House is quietly reshaping who you are, and today's Capricorn Sun square from your 10th House is forcing a career reckoning you can't postpone. Meanwhile Jupiter in Leo is striking a romantic spark in your 5th House \u2014 if you dare grab it. Comment your sign and tell me where Saturn is squeezing you hardest.",
   "youtube_tags": [
-    "astrology",
-    "horoscope",
-    "aries",
+    "aries horoscope",
+    "aries daily horoscope",
+    "aries today",
+    "saturn conjunct sun",
+    "mars square saturn",
+    "jupiter in leo",
+    "aries love horoscope",
+    "aries career horoscope",
     "daily horoscope",
-    "mars",
-    "pluto",
-    "saturn",
-    "love prediction",
-    "career horoscope",
-    "fire element",
+    "cosmic energy",
     "zodiac signs",
-    "tarot astrology"
+    "aries astrology"
   ],
   "type": "daily",
   "target": "Aries",
-  "date": "December 25, 2026",
+  "date": "December 26, 2026",
   "images": [
     "assets/zodiac_signs/Aries.jpg"
   ],
