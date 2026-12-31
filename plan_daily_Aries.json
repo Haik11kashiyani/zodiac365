@@ -1,42 +1,54 @@
 {
-  "script_text": "Stop! Aries, the stars are screaming at you right now. Mercury is forming a tense square to Mars, your ruling planet and fire element, in the 1st House. Saturn trines your Sun in the 10th House, igniting friction and sudden clarity. This activation touches your 1st House drive and 10th House reputation. With this square, the 7th House of partnerships feels unstable. If single, your 1st House fire draws intense, mirror-like people; if taken, avoid overcommitting to fix the 7th House tension. The 10th House trine to Saturn means stalled career moves now. Do not force a promotion or funding until Mars settles; then a sudden bonus or breakthrough lands in your 10th House. Avoid letting the 1st House flare make you impulsive in love, or you will wreck the 7th House; a surprise gift comes through a friend's request. Follow for tomorrow's reading.",
+  "script_text": "Stop \u2014 Aries, before you pour that midnight toast, the stars have a final decree for your sign. Your ruler Mars races through Sagittarius, casting a fire trine to Jupiter in Leo from your 9th House of expansion, charging your 5th House of passion. Meanwhile Neptune, reborn in Aries itself, sextiles Pluto in Aquarius from your 11th House \u2014 dissolving old identities in your 1st House. Love: single Aries \u2014 Mars-Jupiter delivers a flirtation through a friend or group; say yes before midnight. Taken Aries \u2014 Neptune warns stop idealizing your partner; one raw truth tonight deepens everything. Career: the Capricorn Sun blazes in your 10th House while retrograde Mercury stalls contracts \u2014 reread every line before signing; an eleventh-hour windfall hides in your 11th House of allies. Avoid false promises tonight \u2014 an unexpected gift arrives through an old friend. Follow for tomorrow's New Year reading \u2014 the first chart of 2027 rewrites your fire.",
   "captions_structure": [
     {
-      "text": "ARIES",
+      "text": "ARIES ALERT",
       "type": "header"
     },
     {
-      "text": "Stop! Aries, the stars are screaming at you right now.",
+      "text": "Mars casts a fire trine to Jupiter from your 9th House \u2014 courage ignites your 5th House of passion.",
+      "type": "normal"
+    },
+    {
+      "text": "Neptune dissolves old identities in your 1st House \u2014 you are not who you were last January.",
+      "type": "normal"
+    },
+    {
+      "text": "Reread every contract line before signing \u2014 a windfall hides in your 11th House of allies.",
+      "type": "normal"
+    },
+    {
+      "text": "Follow for tomorrow's New Year reading.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
-    "7",
-    "14",
-    "23"
+    "3",
+    "17",
+    "28"
   ],
-  "lucky_color": "Emerald Green",
-  "monthly_vibe": "Bold Tension",
-  "title": "Aries \u2014 The Stars Are Screaming Now",
-  "youtube_title": "Aries: Don't Ignore This Warning #shorts",
-  "youtube_description": "Aries, Mercury is squaring Mars in your 1st House while Saturn trines your Sun in the 10th House, and the love and career shifts are intense. Find out what this means for relationships and money today. Comment your sign.",
+  "lucky_color": "Deep Scarlet",
+  "monthly_vibe": "Fiery Rebirth",
+  "title": "Aries Daily Horoscope December 31, 2026",
+  "youtube_title": "Aries \u2014 Read This Before Midnight #shorts",
+  "youtube_description": "Aries, before the clock strikes twelve, your ruler Mars is casting a fire trine to Jupiter in Leo while Neptune dissolves your old identity \u2014 find out exactly what it means for your love life and career tonight. Comment your sign below and follow for tomorrow's New Year reading.",
   "youtube_tags": [
-    "astrology",
-    "horoscope",
-    "aries",
+    "aries horoscope",
+    "aries daily",
+    "aries today",
+    "mars trine jupiter",
+    "neptune in aries",
+    "aries love",
+    "aries career",
     "daily horoscope",
-    "mercury square",
-    "mars aspect",
-    "love prediction",
-    "career astrology",
+    "astrology",
     "fire sign",
-    "free astrology",
-    "dec 28 2026",
-    "reading"
+    "new years eve horoscope",
+    "aries december"
   ],
   "type": "daily",
   "target": "Aries",
-  "date": "December 28, 2026",
+  "date": "December 31, 2026",
   "images": [
     "assets/zodiac_signs/Aries.jpg"
   ],

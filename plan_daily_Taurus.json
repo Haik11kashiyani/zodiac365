@@ -1,40 +1,62 @@
 {
-  "script_text": "Stop! Taurus, the stars are screaming at you right now. Venus, your ruling planet and the lord of your 4th House, is forming a tense square to Saturn in your 10th House. Meanwhile, Mercury opposes Pluto in your 2nd House, while the Moon moves through your 7th House. This Earth sign chart feels restrictive, so avoid forcing decisions before the Moon leaves your 7th House. In love, with Venus squaring Saturn in the 7th House, relationships need patience and calm words; don't pick fights over money or commitment. Instead, trust the quiet bond forming. In career and money, the Saturn square in the 10th House means your professional reputation requires careful budgeting and long-term planning; the Mercury-Pluto opposition in the 2nd House warns against risky investments. Seek steady action over risky gambles. A warning: avoid clinging to the past. Follow for tomorrow's reading.",
+  "script_text": "Stop scrolling, Taurus \u2014 the stars just flipped your script. Venus, your ruling planet, still trines your Sun from Capricorn in your 9th House of far horizons, but Mercury turned retrograde there, conjunct the Sun and squaring Mars in Aries, your 12th House of hidden things \u2014 old arguments are clawing back to the surface. In love, Jupiter in Virgo, your 5th House of romance, keeps your charm switched on: singles, expect a reconnection before midnight; couples, don't let Mercury rehash an old wound at tonight's party. At work, Pluto in Aquarius, your 10th House of career, squares your Sun \u2014 a power shift is brewing, so stay quiet and strategic. But watch your wallet: Uranus in Gemini, your 2nd House of income, brings surprise expenses. Earth sign, ground yourself before signing anything. Follow for tomorrow's reading as Mercury retrograde deepens.",
   "captions_structure": [
     {
-      "text": "TAURUS",
+      "text": "TAURUS ALERT",
       "type": "header"
     },
     {
-      "text": "Stop! Taurus, the stars are screaming at you right now.",
+      "text": "Stop scrolling, Taurus \u2014 the stars just flipped your script.",
+      "type": "normal"
+    },
+    {
+      "text": "Venus, your ruling planet, trines your Sun from Capricorn in your 9th House of far horizons, but Mercury turned retrograde there, conjunct the Sun and squaring Mars in Aries, your 12th House of hidden things.",
+      "type": "normal"
+    },
+    {
+      "text": "In love, Jupiter in Virgo, your 5th House of romance, keeps your charm switched on \u2014 singles expect a reconnection before midnight, couples don't let Mercury rehash an old wound tonight.",
+      "type": "normal"
+    },
+    {
+      "text": "At work, Pluto in Aquarius, your 10th House of career, squares your Sun \u2014 a power shift is brewing, stay quiet and strategic.",
+      "type": "normal"
+    },
+    {
+      "text": "But watch your wallet: Uranus in Gemini, your 2nd House of income, brings surprise expenses. Earth sign, ground yourself before signing anything.",
+      "type": "normal"
+    },
+    {
+      "text": "Follow for tomorrow's reading as Mercury retrograde deepens.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
-    "7",
+    "6",
     "11",
-    "21"
+    "27"
   ],
-  "lucky_color": "Emerald Green",
-  "monthly_vibe": "Reflective & Calm",
-  "title": "Taurus Daily Horoscope December 28, 2026",
-  "youtube_title": "Taurus: The Stars Are Warning You #shorts",
-  "youtube_description": "Taurus, Venus is squaring Saturn in your 10th House while Mercury opposes Pluto in your 2nd House. Discover the love and money shifts you must not miss today. Comment your sign.",
+  "lucky_color": "Forest Green",
+  "monthly_vibe": "Quiet Transformation",
+  "title": "Taurus Daily Horoscope December 31, 2026",
+  "youtube_title": "Taurus \u2014 Mercury Retrograde Is Testing You Now #shorts",
+  "youtube_description": "Venus is trining your Sun while Mercury retrograde squares Mars, and Pluto in your 10th House is quietly brewing a career shake-up. Find out why tonight's party could rekindle an old flame or reopen an old wound. Comment your sign below and subscribe so you don't miss tomorrow's reading.",
   "youtube_tags": [
-    "taurus",
-    "astrology",
-    "horoscope",
-    "daily prediction",
     "taurus horoscope",
-    "love and money",
-    "zodiac",
-    "planetary transit",
-    "taurus love",
-    "career guidance"
+    "daily horoscope",
+    "venus transit taurus",
+    "mercury retrograde",
+    "taurus love horoscope",
+    "taurus career",
+    "pluto aquarius",
+    "uranus gemini",
+    "taurus today",
+    "astrology daily",
+    "cosmic reading",
+    "star sign taurus"
   ],
   "type": "daily",
   "target": "Taurus",
-  "date": "December 28, 2026",
+  "date": "December 31, 2026",
   "images": [
     "assets/zodiac_signs/Taurus.jpg"
   ],
