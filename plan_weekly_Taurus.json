@@ -1,42 +1,50 @@
 {
-    "script_text": "Something enormous is hitting Taurus this week, and your Earth-element foundation is about to shake. As an Earth sign ruled by Venus, Monday brings a square between Mars and Saturn in your 7th House, disrupting contracts. Tuesday offers a trine between Venus and Jupiter in your 5th House, sparking love and joy. Wednesday is neutral, but an opposition between the Sun and Neptune in your 10th House clouds career plans. Midweek, Venus enters your 1st House in conjunction with the Sun, shifting identity. Late week, a sextile between the Moon and Uranus in your 4th House brings family insights. The weekend brings steady energy for grounding experiences. Your best day is Thursday because Venus enters your 7th House, boosting love and money. Your worst day is Monday because Mars squares Saturn in your 7th House. Trust Venus for your money guidance. Follow for daily updates.",
+    "script_text": "Taurus, don't unpack yet \u2014 Mercury retrograde in Capricorn and your 9th House rewrites the itinerary before you've booked it. Monday through Wednesday, Mercury retrograde quincunxes Jupiter retrograde in Gemini, your 2nd House \u2014 an old money door creaks open Tuesday, but only after paperwork fixes. Wednesday turns raw: Mars retrograde in Leo, your 4th House, squares your Sun \u2014 sidestep family debates; stay quiet, not right. Thursday, Venus \u2014 your ruling planet \u2014 ingresses Aquarius, igniting your 10th House of career; your boss sees you. Late week, Venus conjoins Pluto there: love turns magnetic, singles simmer Friday, couples talk Saturday as Venus trines Jupiter, blessing heart and bank account. The Capricorn Sun trines your Earth sign all week, steadying foundations. Thursday is your power day \u2014 Venus enters your 10th House. Wednesday is hardest \u2014 Mars retro squares your Sun. Rewrite one abandoned goal before Thursday; Mercury retrograde rewards revision. Follow for daily updates.",
     "captions_structure": [
         {
-            "text": "TAURUS",
+            "text": "TAURUS ALERT",
             "type": "header"
         },
         {
-            "text": "Something enormous is hitting Taurus this week, and your Earth-element foundation is about to shake.",
+            "text": "Mercury retrograde in Capricorn and your 9th House rewrites your itinerary before you've booked it.",
+            "type": "normal"
+        },
+        {
+            "text": "Thursday, Venus \u2014 your ruling planet \u2014 ingresses Aquarius and ignites your 10th House of career.",
+            "type": "normal"
+        },
+        {
+            "text": "Late week, Venus conjoins Pluto \u2014 love turns magnetic Friday and Saturday.",
             "type": "normal"
         }
     ],
     "lucky_numbers": [
-        "7",
-        "11",
-        "21"
+        "4",
+        "17",
+        "29"
     ],
-    "lucky_color": "Emerald Green",
-    "monthly_vibe": "Grounded Stability",
-    "title": "Taurus \u2014 The Week of Earthquakes",
-    "youtube_title": "Taurus \u2014 Something Big Is Coming #shorts",
-    "youtube_description": "Taurus, this week brings a Mars-Saturn square and a Venus-Jupiter trine that will shake your 7th and 5th Houses. Discover how the Venus-Sun conjunction midweek changes your identity and why Thursday is your power day. Comment your sign.",
+    "lucky_color": "Deep Forest Green",
+    "monthly_vibe": "Grounded Ambition",
+    "title": "Taurus Weekly Horoscope January 01, 2027",
+    "youtube_title": "Taurus \u2014 Venus Just Ignited Your Career House #shorts",
+    "youtube_description": "Taurus, Mercury retrograde in your 9th House is rewriting your plans before you book them \u2014 and Thursday your ruling planet Venus ignites your 10th House, putting your career in the spotlight. Discover why Wednesday tests your home front while Friday turns love magnetic under Venus conjoining Pluto. Comment your sign below and subscribe for daily updates.",
     "youtube_tags": [
-        "taurus",
         "taurus horoscope",
+        "weekly horoscope",
         "taurus weekly",
+        "venus transit",
+        "mercury retrograde",
+        "career forecast",
+        "love horoscope",
+        "january 2027",
         "astrology forecast",
         "taurus love",
-        "taurus career",
-        "mars saturn square",
-        "venus jupiter trine",
-        "moon uranus sextile",
-        "conjunction sun",
-        "opposition sun neptune",
-        "weekly astrology"
+        "cosmic guidance",
+        "star signs"
     ],
     "type": "weekly",
     "target": "Taurus",
-    "date": "Dec 31 - Jan 06",
+    "date": "Jan 01 - Jan 07",
     "images": [
         "assets/zodiac_signs/Taurus.jpg"
     ],
