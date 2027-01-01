@@ -1,46 +1,59 @@
 {
-  "script_text": "Stop, Pisces, the stars are screaming at you now. Mercury is forming a tense square to Neptune, your traditional ruling planet (Jupiter, modern ruler), stirring emotional static in your 5th House of romance and creative projects. Saturn is opposing Neptune in your 9th House of travel and spirituality. This water-element current in your 3rd House makes every word feel heavy. In love, this tension pulls you into fantasy; if single, you'll attract someone mirroring your unspoken dreams with a receptive soul. If taken, watch for a partner who avoids real intimacy. In career and money, your 10th House of reputation needs grounding through concrete action. A side project in your 6th House can turn restless energy into steady income and new clients. Avoid chasing mirages tonight, because an unexpected blessing arrives through honest communication and a quiet night's sleep under the water element. Follow for tomorrow's reading.",
+  "script_text": "Stop scrolling, Pisces \u2014 Neptune just flooded your New Year with a message you can't ignore. Your ruling planet glides through Aries and your 2nd House of money, dissolving fears around what you deserve, while Saturn completes its two-year test in your sign, tightening your 1st House of identity. Jupiter in Cancer trines your Pisces Sun from your 5th House of romance, and the Capricorn Sun sextiles your water sign from your 11th House of friends. In love, Jupiter's trine turns a familiar face electric \u2014 single Pisces, accept that invitation; taken Pisces, don't reopen an old wound before midnight. Neptune fogs your 2nd House, so delay signing until a Capricorn or Virgo friend reviews it \u2014 protect funds earmarked for your 10th House ambitions. Mercury retrograde in your 11th House returns someone from your past with an unexpected opportunity. Follow for tomorrow's reading \u2014 Saturn's exit from Pisces deserves your attention.",
   "captions_structure": [
     {
-      "text": "PISCES",
+      "text": "PISCES ALERT",
       "type": "header"
     },
     {
-      "text": "Stop, Pisces, the stars are screaming at you now.",
+      "text": "Stop scrolling, Pisces \u2014 Neptune just flooded your New Year with a message you can't ignore.",
+      "type": "normal"
+    },
+    {
+      "text": "Your ruling planet glides through Aries and your 2nd House of money while Saturn tightens your 1st House of identity.",
+      "type": "normal"
+    },
+    {
+      "text": "Jupiter in Cancer trines your Pisces Sun from your 5th House of romance \u2014 love turns electric today.",
+      "type": "normal"
+    },
+    {
+      "text": "Mercury retrograde in your 11th House returns someone from your past with an unexpected opportunity.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
     "7",
-    "11",
-    "21"
+    "14",
+    "23"
   ],
-  "lucky_color": "Emerald Green",
-  "monthly_vibe": "Restless Reflection",
-  "title": "Pisces Daily Horoscope December 31, 2026",
-  "youtube_title": "The Stars Are Screaming for Pisces #shorts",
-  "youtube_description": "Pisces, Mercury is squaring Neptune and Saturn is opposing your ruling planet, and I reveal exactly how this water-element current hits your 5th, 9th, and 3rd Houses. Discover the love and career moves for December 31, 2026. Comment your sign.",
+  "lucky_color": "Moonlit Silver",
+  "monthly_vibe": "Quiet Transformation",
+  "title": "Pisces Daily Horoscope January 01, 2027",
+  "youtube_title": "Pisces, Don't Ignore Saturn's Final Push #shorts",
+  "youtube_description": "Saturn is finishing its two-year passage through your sign while Neptune fogs your 2nd House of money \u2014 what does that mean on your first day of 2027? This reading reveals exactly where Jupiter's trine will spark your love life and why someone from your past is about to reappear. Comment your sign and let the stars guide your New Year.",
   "youtube_tags": [
-    "pisces",
-    "astrology",
-    "horoscope",
-    "daily",
-    "neptune",
-    "pisces prediction",
-    "love horoscope",
-    "career astrology",
-    "water sign",
-    "free reading",
-    "dec 31 2026",
-    "cosmic energy"
+    "pisces horoscope",
+    "daily horoscope",
+    "pisces today",
+    "saturn in pisces",
+    "neptune transit",
+    "jupiter trine",
+    "pisces love",
+    "pisces career",
+    "water sign astrology",
+    "january horoscope",
+    "cosmic guidance",
+    "stars aligned"
   ],
   "type": "daily",
   "target": "Pisces",
-  "date": "December 31, 2026",
+  "date": "January 01, 2027",
   "images": [
     "assets/zodiac_signs/Pisces.jpg"
   ],
   "active": true,
-  "status": "uploaded",
-  "file_name": "plan_daily_Pisces.json"
+  "status": "error",
+  "file_name": "plan_daily_Pisces.json",
+  "error_reason": "Upload failed"
 }

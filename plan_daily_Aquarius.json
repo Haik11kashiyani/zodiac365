@@ -1,42 +1,66 @@
 {
-  "script_text": "Stop! Aquarius, the stars are screaming at you right now. Uranus, your ruling planet, forms a square with Saturn in your 11th House, igniting sudden upheaval in your friendships and groups. Saturn's opposition to your 10th House is pressuring you to redefine your public ambitions before the year closes. This air-driven restlessness also trines your 12th House of solitude, but Saturn's pressure warns against overindulgence. In love, this tension pushes you toward an unexpected connection that demands honesty; if taken, watch for possessiveness, if single, your Air nature attracts a free-thinking soul seeking freedom. With Saturn opposing your 10th House, avoid clinging to old contracts; instead, renegotiate your path with courage, because this closing year favors bold reinvention in career and money. A warning: don't let sudden changes in groups isolate you, or an unexpected blessing of a fresh network will open doors you didn't imagine. Follow for tomorrow's reading.",
+  "script_text": "Stop right there, Aquarius \u2014 Pluto is standing inside your sign today, and nothing about you will ever look the same. Your ruler Uranus blazes through fellow air sign Gemini in your 5th House of creativity, forming a trine that floods your mind with electric ideas. Pluto's slow burn through your 1st House of Self forces you to shed an old identity, while the Capricorn Sun retreats into your 12th House urging quiet reflection. Love: Jupiter expands through Leo and your 7th House of Partnerships. Single Aquarians meet someone bold through friends, as Venus in Sagittarius lights your 11th House. If committed, resist rehashing old arguments tonight. Career: Mars charges through Scorpio in your 10th House demanding bold professional moves, but Saturn retrograde in Pisces guards your 2nd House of Money \u2014 postpone big purchases today. Blessing: an unexpected refund arrives through an old connection. Follow for tomorrow's reading.",
   "captions_structure": [
     {
-      "text": "AQUARIUS",
+      "text": "AQUARIUS ALERT",
       "type": "header"
     },
     {
-      "text": "Stop! Aquarius, the stars are screaming at you right now.",
+      "text": "Stop right there, Aquarius \u2014 Pluto is standing inside your sign today, and nothing about you will ever look the same.",
+      "type": "normal"
+    },
+    {
+      "text": "Your ruler Uranus blazes through fellow air sign Gemini in your 5th House of creativity, forming a trine that floods your mind with electric ideas.",
+      "type": "normal"
+    },
+    {
+      "text": "Pluto's slow burn through your 1st House of Self forces you to shed an old identity, while the Capricorn Sun retreats into your 12th House urging quiet reflection.",
+      "type": "normal"
+    },
+    {
+      "text": "Love: Jupiter expands through Leo and your 7th House of Partnerships. Single Aquarians meet someone bold through friends, as Venus in Sagittarius lights your 11th House. If committed, resist rehashing old arguments tonight.",
+      "type": "normal"
+    },
+    {
+      "text": "Career: Mars charges through Scorpio in your 10th House demanding bold professional moves, but Saturn retrograde in Pisces guards your 2nd House of Money \u2014 postpone big purchases today.",
+      "type": "normal"
+    },
+    {
+      "text": "Blessing: an unexpected refund arrives through an old connection.",
+      "type": "normal"
+    },
+    {
+      "text": "Follow for tomorrow's reading.",
       "type": "normal"
     }
   ],
   "lucky_numbers": [
     "7",
     "11",
-    "21"
+    "29"
   ],
-  "lucky_color": "Emerald Green",
-  "monthly_vibe": "Reflective & Calm",
-  "title": "Aquarius Daily Horoscope December 31, 2026",
-  "youtube_title": "The Stars Are Warning Aquarius Now #shorts",
-  "youtube_description": "Aquarius, real cosmic tension is breaking loose on December 31, 2026, with Uranus squaring Saturn in your 11th House and Saturn opposing your 10th House. This means sudden upheavals in friendships and career pressure, so comment your sign to get your own forecast.",
+  "lucky_color": "Electric Teal",
+  "monthly_vibe": "Electric Rebirth",
+  "title": "Aquarius Daily Horoscope January 01, 2027",
+  "youtube_title": "Pluto Is Rewriting Aquarius \u2014 Don't Resist It #shorts",
+  "youtube_description": "Pluto is standing inside Aquarius today, forcing a total identity rebirth in your 1st House while your ruler Uranus trines your sign with electric ideas. Find out why Saturn retrograde is guarding your money and how Jupiter in your 7th House could spark unexpected love before midnight. Comment your sign below so the stars can guide your week.",
   "youtube_tags": [
-    "astrology",
-    "horoscope",
-    "aquarius",
+    "aquarius horoscope",
     "daily horoscope",
-    "uranus",
-    "saturn",
-    "zodiac signs",
-    "love horoscope",
-    "career advice",
-    "dec 31 2026",
-    "cosmic energy",
-    "planet transits"
+    "aquarius astrology",
+    "pluto in aquarius",
+    "uranus in gemini",
+    "january 2027",
+    "aquarius love reading",
+    "aquarius career",
+    "star sign forecast",
+    "cosmic guidance",
+    "horoscope today",
+    "zodiac predictions"
   ],
   "type": "daily",
   "target": "Aquarius",
-  "date": "December 31, 2026",
+  "date": "January 01, 2027",
   "images": [
     "assets/zodiac_signs/Aquarius.jpg"
   ],
